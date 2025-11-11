@@ -1,0 +1,56 @@
+.cluesSection {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 350px;
+  min-width: 280px;
+}
+
+.cluesTitle {
+  font-family: var(--font-primary);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  margin: 0 0 0.5rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--color-border);
+}
+
+.cluesList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.clueItem {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.375rem 0.5rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.15s;
+}
+
+.clueItem:hover {
+  background-color: var(--color-cell-hover);
+}
+
+.clueItem.selected {
+  background-color: var(--color-cell-selected);
+}
+
+.clueNumber {
+  font-weight: 700;
+  color: var(--color-text-primary);
+  min-width: 2rem;
+  flex-shrink: 0;
+}
+
+.clueText {
+  color: var(--color-text-secondary);
+  line-height: 1.3;
+}

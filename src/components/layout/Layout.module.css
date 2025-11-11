@@ -1,0 +1,20 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+  margin: 0 auto;
+  padding: var(--spacing-xl) var(--spacing-lg);
+}
+
+.footer {
+  text-align: center;
+  padding: var(--spacing-lg);
+  font-size: var(--font-size-small);
+  color: var(--color-text);
+  opacity: 0.6;
+}

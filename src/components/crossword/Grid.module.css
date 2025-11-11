@@ -1,0 +1,14 @@
+.gridContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.grid {
+  position: relative;
+  display: grid;
+  gap: 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  background-color: var(--color-white);
+}

@@ -1,0 +1,3314 @@
+[
+  {
+    "term": "BERG",
+    "clue": "Natürliche Erhebung",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "SEE",
+    "clue": "Binnengewässer",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "WALD",
+    "clue": "Baumbestandene Fläche",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "BAUM",
+    "clue": "Holzpflanze mit Stamm",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "BLUME",
+    "clue": "Blühende Pflanze",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "MEER",
+    "clue": "Grosses Salzwasser",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "WIESE",
+    "clue": "Grasbewachsene Fläche",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "REGEN",
+    "clue": "Niederschlag in Tropfen",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Wetter"
+    ]
+  },
+  {
+    "term": "FELS",
+    "clue": "Massives Gestein",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "STRAND",
+    "clue": "Uferzone am Meer",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "SONNE",
+    "clue": "Stern am Taghimmel",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Astronomie"
+    ]
+  },
+  {
+    "term": "MOOS",
+    "clue": "Pflanzenfilz auf Steinen",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "BIOTOP",
+    "clue": "Lebensraum einer Art",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "ÖKOSYSTEM",
+    "clue": "Lebensgemeinschaft mit Umwelt",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "KARST",
+    "clue": "Kalkverwitterte Landschaft",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "TORF",
+    "clue": "Organisches Moorsubstrat",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "MOOR",
+    "clue": "Nassgebiet mit Torfbildung",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "DÜNE",
+    "clue": "Sandform an Küsten",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "KIEFER",
+    "clue": "Nadelbaumart",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "BIRKE",
+    "clue": "Laubbaum mit heller Rinde",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "EICHEL",
+    "clue": "Baumfrucht der Eiche",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "FARN",
+    "clue": "Gefäßpflanze ohne Samen",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "PFLANZE",
+    "clue": "Grünes Lebewesen",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "HABITAT",
+    "clue": "Natürlicher Lebensraum",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "KORALLE",
+    "clue": "Riffbildender Organismus",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Meeresbiologie"
+    ]
+  },
+  {
+    "term": "STRÖMUNG",
+    "clue": "Wasserbewegung",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "QUELLE",
+    "clue": "Wasserursprung",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "AUE",
+    "clue": "Flussaue mit Vegetation",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "HÖHLE",
+    "clue": "Unterirdischer Hohlraum",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "SCHLUCHT",
+    "clue": "Enges Tal mit steilen Wänden",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "VULKAN",
+    "clue": "Magmafördernde Erdöffnung",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "GLETSCHER",
+    "clue": "Grössere Eismasse im Gebirge",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "WURZEL",
+    "clue": "Pflanzenteil zur Verankerung",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "ALGE",
+    "clue": "Wasserpflanze, meist einzellig",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "POLLEN",
+    "clue": "Blütenstaub zur Befruchtung",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "MORÄNE",
+    "clue": "Gesteinsschutt eines Gletschers",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "STOMATA",
+    "clue": "Pflanzenporen an Blättern",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "XEROPHYT",
+    "clue": "Dürreangepasste Pflanze",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "MESOPHYT",
+    "clue": "Pflanze mässiger Feuchte",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "EUTROPHIE",
+    "clue": "Nährstoffanreicherung in Gewässern",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "PHREATISCH",
+    "clue": "Grundwasserbezogen (hydr.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "SYMBIOSE",
+    "clue": "Zusammenleben zweier Organismen",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "SAPROPHYT",
+    "clue": "Zersetzer toter organischer Substanz",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "ANEMOPHIL",
+    "clue": "Windbestäubend (Pfl.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "EPIPHYT",
+    "clue": "Auf Pflanzen lebende Pflanze",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "GLAZIAL",
+    "clue": "Eisbedingt, glaziale Prozesse",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "LOESS",
+    "clue": "Feines, siltiges Sediment",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "PSAMMOPHIL",
+    "clue": "Sandliebend (Pfl./Tier)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "EPIFAUNA",
+    "clue": "Auf Grund lebende Tiere",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "HYDROMORPH",
+    "clue": "Durch Wasser geprägter Boden",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Bodenkunde"
+    ]
+  },
+  {
+    "term": "RHEOPHIL",
+    "clue": "Strömungsliebend (Fisch/Insekt)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "OMBROTROPH",
+    "clue": "Nur von Niederschlag ernährtes Moor",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "XEROKLIMA",
+    "clue": "Trockenklima (fachl.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Klimatologie"
+    ]
+  },
+  {
+    "term": "NITROPHIL",
+    "clue": "Stickstoffliebend (Pfl.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "OLIGOTROPH",
+    "clue": "Nährstoffarmes Gewässer",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "FLORA",
+    "clue": "Pflanzenwelt einer Region",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "FAUNA",
+    "clue": "Tierwelt einer Region",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "RHIZOM",
+    "clue": "Unterirdischer Spross (Bot.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "KRATER",
+    "clue": "Trichterförmige Vulkanöffnung",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "PLANKTON",
+    "clue": "Im Wasser treibende Organismen",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "HAIN",
+    "clue": "Kleiner Baumbestand",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "TAL",
+    "clue": "Niedrigere Geländesenkung",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "HÜGEL",
+    "clue": "Kleine Erhebung",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "FELD",
+    "clue": "Offenes Ackerland",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Landwirtschaft"
+    ]
+  },
+  {
+    "term": "WASSER",
+    "clue": "Allgemeiner Sammelbegriff für Flüssigkeit",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "BACH",
+    "clue": "Kleines fliessendes Gewässer",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "TAU",
+    "clue": "Morgentau auf Pflanzen",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Wetter"
+    ]
+  },
+  {
+    "term": "NEBEL",
+    "clue": "In Bodennähe schwebender Wasserdampf",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Wetter"
+    ]
+  },
+  {
+    "term": "GARTEN",
+    "clue": "Anbaufläche für Pflanzen",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Alltag"
+    ]
+  },
+  {
+    "term": "REBE",
+    "clue": "Weinpflanze",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "WEIDE",
+    "clue": "Futterfläche für Vieh",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Landwirtschaft"
+    ]
+  },
+  {
+    "term": "WURM",
+    "clue": "Kleines, schlängelndes Tier",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "FISCH",
+    "clue": "Wasserlebender Wirbeltier",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "VOGEL",
+    "clue": "Geflügeltes Wirbeltier",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "BLATT",
+    "clue": "Photosynthetischer Pflanzenteil",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "SAMEN",
+    "clue": "Vermehrungseinheit vieler Pflanzen",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "AST",
+    "clue": "Seitlicher Zweig eines Baums",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "BLATTLAUS",
+    "clue": "Kleines Pflanzensaugendes Insekt",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "WIND",
+    "clue": "Luftbewegung",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Wetter"
+    ]
+  },
+  {
+    "term": "TAUBE",
+    "clue": "Stadt- und Landvogel",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "HASE",
+    "clue": "Schnelles Säugetier mit langen Ohren",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "REH",
+    "clue": "Wildes Huftier (kleiner Hirsch)",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "ENZIAN",
+    "clue": "Blaue Bergblume",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "KORN",
+    "clue": "Getreidefrucht",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Landwirtschaft"
+    ]
+  },
+  {
+    "term": "KALK",
+    "clue": "Mineralischer Stoff in Böden",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "SAND",
+    "clue": "Körniges Material an Küsten",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "KLEE",
+    "clue": "Wiesenpflanze mit dreiblättrigen Blättern",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "LEHM",
+    "clue": "Feinkörniger Boden",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Bodenkunde"
+    ]
+  },
+  {
+    "term": "HORST",
+    "clue": "Vogelnestgrösserer Art",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "KIEFERN",
+    "clue": "Plural: Nadelbäume (Kzw.)",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "KRAUT",
+    "clue": "Kräuter- oder Pflanzenwuchs",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "HEIDE",
+    "clue": "Offene, niedrig bewachsene Landschaft",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "WIEH",
+    "clue": "(selten) Weideplatz",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Region"
+    ]
+  },
+  {
+    "term": "MÖWE",
+    "clue": "Küstenvogel",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "KRAKE",
+    "clue": "Meerestier mit Armen (Tintenfisch)",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Meeresbiologie"
+    ]
+  },
+  {
+    "term": "SCHILF",
+    "clue": "Ufergehölz aus hohen Gräsern",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "BOCK",
+    "clue": "Männliches Reh oder Ziegenart",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "DUCKE",
+    "clue": "Wasservogel (Entenfamilie)",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "FUCHS",
+    "clue": "Rotbraunes Raubtier",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "EICHE",
+    "clue": "Langsam wachsende Laubbaumart",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "LINDEN",
+    "clue": "Laubbäume mit duftenden Blüten",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "ROSE",
+    "clue": "Beliebte Zierblume",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Garten"
+    ]
+  },
+  {
+    "term": "KARPFEN",
+    "clue": "Süsswasserfisch",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "OLIVE",
+    "clue": "Frucht des Olivenbaums",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "ARBE",
+    "clue": "(kurz) Arbeitsbegriff in Lokalgebrauch",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Region"
+    ]
+  },
+  {
+    "term": "EIDECHSE",
+    "clue": "Kleines Reptil",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "KÄFER",
+    "clue": "Insektenordnung mit harter Deckflügeln",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "KORNBLUME",
+    "clue": "Blaue Feldblume",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "BLAUBEERE",
+    "clue": "Kleine süsse Beere",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "PFAU",
+    "clue": "Prächtiger Federvogel",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "SÄGE",
+    "clue": "Werkzeug zum Holztrennen",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Alltag"
+    ]
+  },
+  {
+    "term": "KAMEL",
+    "clue": "Wüstentier mit Höckern",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "KAKTUS",
+    "clue": "Sukkulente mit Stacheln",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "SCHAR",
+    "clue": "Gruppe von Tieren (z. B. Vögel)",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "WEG",
+    "clue": "Pfad oder Strasse",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "HÜTTE",
+    "clue": "Kleines Schutzgebäude in Bergen",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Alltag"
+    ]
+  },
+  {
+    "term": "LAUB",
+    "clue": "Gefallene Blätter",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "PILZ",
+    "clue": "Nichtpflanzliches, nichttierisches Lebewesen",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "MÜCKE",
+    "clue": "Kleines blutsaugendes Insekt",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "KORMORAN",
+    "clue": "Fischfressender Seevogel",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "NUSS",
+    "clue": "Harte Schale mit Kern innen",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "ZURR",
+    "clue": "Kurzes Fachwort (region.)",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Region"
+    ]
+  },
+  {
+    "term": "KLEESEIDE",
+    "clue": "(selten) Pflanzenbezeichnung",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "HÖRN",
+    "clue": "(region.) Kleine Landform",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Region"
+    ]
+  },
+  {
+    "term": "TAUBEICHEN",
+    "clue": "Kleine Eiche (verniedlicht)",
+    "difficulty": "leicht",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "BIOMASSE",
+    "clue": "Gesamte organische Substanz",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "KOHLE",
+    "clue": "Fossiler Brennstoff",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "SILIKAT",
+    "clue": "Mineralgruppe mit SiO4",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "SCHLAMM",
+    "clue": "Feuchter Erdschlamm",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "ESTUAR",
+    "clue": "Mündungstrichter eines Flusses",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "REGENWALD",
+    "clue": "Dichter, feuchter Wald in Tropen",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "LAHAR",
+    "clue": "Vulkanischer Schuttstrom",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "SCHILDBRUT",
+    "clue": "Eierablage bei Schildkröten",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "AKKER",
+    "clue": "Acker (alt/region.)",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Landwirtschaft"
+    ]
+  },
+  {
+    "term": "QUARZ",
+    "clue": "Häufiges Mineral, Sandbestandteil",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "ENDEMIK",
+    "clue": "Nur in einer Region vorkommende Art",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "NABU",
+    "clue": "Naturschutzorganisation (Abk.)",
+    "difficulty": "mittel",
+    "tags": [
+      "Eigenname",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "KREUZBLÜTER",
+    "clue": "Pflanzenfamilie mit Kreuzblättern",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "REGENWURM",
+    "clue": "Bodenbewohnender Nützling",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "NIBELUNG",
+    "clue": "(regional) Flurname/Bezeichnung",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Region"
+    ]
+  },
+  {
+    "term": "WASSERGRABEN",
+    "clue": "Kleiner Wasserlauf",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "TRIEB",
+    "clue": "Sprosswachstum einer Pflanze",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "LEBENSRAUM",
+    "clue": "Wohnstätte von Pflanzen/Tieren",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "BRUCHSTÜCK",
+    "clue": "Gesteinsfragment",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "GEZEIT",
+    "clue": "Wechsel von Ebbe und Flut",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "NIEDERUNG",
+    "clue": "Tiefliegende Geländefläche",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "OLIGOHALIN",
+    "clue": "Geringer Salzgehalt (Wasser)",
+    "difficulty": "mittel",
+    "tags": [
+      "Adjektiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "BENTHOS",
+    "clue": "Bodenbewohnende Organismen im Meer",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Meeresbiologie"
+    ]
+  },
+  {
+    "term": "POTAMAL",
+    "clue": "Flussregion stromaufwärts",
+    "difficulty": "mittel",
+    "tags": [
+      "Adjektiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "LUTRA",
+    "clue": "Gattung: Otter (Kzw.)",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "BRASCH",
+    "clue": "Brackiges Wasser (regional)",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "BODENLEBEN",
+    "clue": "Organismen im Erdreich",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "SALZLAKE",
+    "clue": "Stark salzhaltige Lösung",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Chemie"
+    ]
+  },
+  {
+    "term": "GRUNDWASSER",
+    "clue": "Unterirdisch gespeichertes Wasser",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "NADL",
+    "clue": "Nadelblatt (kurz)",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "TERRASSE",
+    "clue": "Geländestufe am Hang",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "MUSCHEL",
+    "clue": "Schalentiere mit zwei Klappen",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Meeresbiologie"
+    ]
+  },
+  {
+    "term": "SCHLUPF",
+    "clue": "Versteck- oder Schlupfzone",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "GÄNSEBL",
+    "clue": "(verkürzt) Gänseblümchen",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "TIEFSEE",
+    "clue": "Tiefste Meeresbereiche",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Meeresbiologie"
+    ]
+  },
+  {
+    "term": "RENKE",
+    "clue": "Süsswasserfisch (Forellenverwandt)",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "BRAND",
+    "clue": "Grossflächiges Feuer in Vegetation",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Umwelt"
+    ]
+  },
+  {
+    "term": "RAPPEL",
+    "clue": "(region.) Kleinformular in Naturkunde",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Region"
+    ]
+  },
+  {
+    "term": "HEU",
+    "clue": "Getrocknetes Gras zur Fütterung",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Landwirtschaft"
+    ]
+  },
+  {
+    "term": "BIODIVERSITÄT",
+    "clue": "Artenvielfalt einer Region",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "KREIDE",
+    "clue": "Weisses Sedimentgestein",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "SAPPHIRE",
+    "clue": "Edelstein (engl. Lehnw.)",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "ROSENRANKE",
+    "clue": "Kletternde Rosengewächse",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Garten"
+    ]
+  },
+  {
+    "term": "QUARK",
+    "clue": "Milchprodukt (landw.)",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Alltag"
+    ]
+  },
+  {
+    "term": "DORNE",
+    "clue": "Stacheliger Pflanzenteil",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "GEYsir",
+    "clue": "Heisses Wasser aus Erdspalten (Kzw.)",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "WURZELHAAR",
+    "clue": "Feine Wurzelverzweigung",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "MEBLE",
+    "clue": "(fiktiv) regionaler Pflanzenname",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Region"
+    ]
+  },
+  {
+    "term": "SILTE",
+    "clue": "Feines Sediment in Gewässern",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "RODUNG",
+    "clue": "Flächenfreimachung von Wald",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Forstwirtschaft"
+    ]
+  },
+  {
+    "term": "KOHÄRENZ",
+    "clue": "Zusammenhalt (fachlich)",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Allgemein"
+    ]
+  },
+  {
+    "term": "RIFF",
+    "clue": "Unterwasserstruktur aus Kalkbildnern",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Meeresbiologie"
+    ]
+  },
+  {
+    "term": "LEBENSZYKLUS",
+    "clue": "Entwicklungsfolge einer Art",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "KORRBINDER",
+    "clue": "Handwerksberuf (trad.)",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "GEWÄCHSHAUS",
+    "clue": "Geschützter Pflanzenraum",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Garten"
+    ]
+  },
+  {
+    "term": "TOPOGRAFIE",
+    "clue": "Geländebeschreibung",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "HEKGARN",
+    "clue": "(regional) Fangnetzart",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Fischerei"
+    ]
+  },
+  {
+    "term": "PHYTOMASSE",
+    "clue": "Pflanzenbiomasse in Ökosystemen",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "TROCKENRIEGEL",
+    "clue": "Trockenmauer (verniedlicht)",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "LEBENSBAUM",
+    "clue": "Immergrüner Nadelbaum",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "HABITATFRAGMENT",
+    "clue": "Zerfallener Lebensraum (kurz)",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "SOMMERWIESE",
+    "clue": "Wiese im Sommerbestand",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "NATURSCHUTZ",
+    "clue": "Schutz von Landschaften und Arten",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "EROSION",
+    "clue": "Abtrag von Boden durch Wasser/Wind",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "SUMPFGELÄNDE",
+    "clue": "Feuchtes, mooriges Terrain",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "BRENNNESSSEL",
+    "clue": "Pflanze mit brennenden Haaren",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "WEIHER",
+    "clue": "Künstlich angelegter Teich",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "STEILUFER",
+    "clue": "Schnell abfallendes Ufer",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "RYTHMUS",
+    "clue": "(Biol.) Periodischer Ablauf",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "FORSTWIRT",
+    "clue": "Beruf: Forstwirtschaftlicher Arbeiter",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Forstwirtschaft"
+    ]
+  },
+  {
+    "term": "WACHSTUMSRING",
+    "clue": "Jahresring eines Baums",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Dendrologie"
+    ]
+  },
+  {
+    "term": "BIRKENSTAMM",
+    "clue": "Stamm einer Birke",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Natur"
+    ]
+  },
+  {
+    "term": "SPRINGBRUNNEN",
+    "clue": "Zierwasseranlage",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Alltag"
+    ]
+  },
+  {
+    "term": "DUNG",
+    "clue": "Organischer Tiermüll als Dünger",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Landwirtschaft"
+    ]
+  },
+  {
+    "term": "SANDSTRAND",
+    "clue": "Breiter Küstenstrand",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "WALDWEG",
+    "clue": "Pfad durch Forstgebiet",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "BACHBETT",
+    "clue": "Bett eines Baches",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "NABUARBEIT",
+    "clue": "Arbeit in Naturschutzorganisation",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "LAUFWURFEL",
+    "clue": "(selten) Bodenform",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "MURE",
+    "clue": "Murgang, schlammiger Bergrutsch",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "RAPS",
+    "clue": "Ölreiches Feldfrucht",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Landwirtschaft"
+    ]
+  },
+  {
+    "term": "ASTER",
+    "clue": "Herbstliche Zierblume",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "WINDPARK",
+    "clue": "Anordnung von Windkraftanlagen",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Energie"
+    ]
+  },
+  {
+    "term": "BACHFLORE",
+    "clue": "Flora entlang kleiner Gewässer",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "HUMUS",
+    "clue": "Organische Bodenkomponente",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Bodenkunde"
+    ]
+  },
+  {
+    "term": "MISCHWALD",
+    "clue": "Wald mit Laub- und Nadelbäumen",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Forstwirtschaft"
+    ]
+  },
+  {
+    "term": "BRUT",
+    "clue": "Nachwuchs bei Vögeln/Tieren",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "WASSERLAUF",
+    "clue": "Natürliches Flussbett",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "BODENFEUCHTE",
+    "clue": "Feuchtigkeitsgehalt des Bodens",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Bodenkunde"
+    ]
+  },
+  {
+    "term": "TAUROHR",
+    "clue": "(region.) Rinne für Regenwasser",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Region"
+    ]
+  },
+  {
+    "term": "NATURGARDE",
+    "clue": "(fiktiv) Pflanzennamen-Kollektion",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "SEEROSE",
+    "clue": "Wasserpflanze mit grossen Blüten",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "LAUBWEG",
+    "clue": "Weg mit Baumlaub bedeckt",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "BODENPROBE",
+    "clue": "Probe zur Analyse des Bodens",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Bodenkunde"
+    ]
+  },
+  {
+    "term": "SUMPFPFLANZE",
+    "clue": "Pflanze angepasst an nasse Böden",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "REGENMESSER",
+    "clue": "Gerät zur Niederschlagsmessung",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Wetter"
+    ]
+  },
+  {
+    "term": "WASSERQUALITÄT",
+    "clue": "Messung von Reinheit und Inhalt",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "SÄUGER",
+    "clue": "Wirbeltier mit Milchgebenden Drüsen",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "PASSEL",
+    "clue": "(regional) Gebirgspasskleinname",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "NATURPARK",
+    "clue": "Grosses, geschütztes Landschaftsareal",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "TALBACH",
+    "clue": "Bach im Talgebiet",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "SILVIKULTUR",
+    "clue": "Waldbewirtschaftung (fachl.)",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Forstwirtschaft"
+    ]
+  },
+  {
+    "term": "GEBIRGSZUG",
+    "clue": "Längliche Bergkette",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "BODENPILZ",
+    "clue": "Pilz, der im Boden lebt",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "KÖRNER",
+    "clue": "Einzelne Getreidefrucht",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Landwirtschaft"
+    ]
+  },
+  {
+    "term": "ENTWÄSSERUNG",
+    "clue": "Ableitung von Wasser aus Land",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "SETZLING",
+    "clue": "Junge Pflanze zum Auspflanzen",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Garten"
+    ]
+  },
+  {
+    "term": "BODENDECKE",
+    "clue": "Pflanzenschicht am Boden",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "GIBEL",
+    "clue": "Dachspitze (regional) in Landschaftsnamen",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Region"
+    ]
+  },
+  {
+    "term": "ZUGEWUCHS",
+    "clue": "Überwachsung einer Fläche",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "LAICHPLATZ",
+    "clue": "Ort der Eierablage bei Fischen",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "FELSSPALTE",
+    "clue": "Riss im Gestein",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "BODENLEHM",
+    "clue": "Lehmiger Erdbestandteil",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Bodenkunde"
+    ]
+  },
+  {
+    "term": "PERTURBATION",
+    "clue": "Störung eines Ökosystems (fachl.)",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "REGENWALDSTAMM",
+    "clue": "Dicker Baumstamm im Regenwald",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "KOMPOST",
+    "clue": "Zersetzter organischer Dünger",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Landwirtschaft"
+    ]
+  },
+  {
+    "term": "SÄUREBODEN",
+    "clue": "Boden mit niedrigem pH",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Bodenkunde"
+    ]
+  },
+  {
+    "term": "GRANAT",
+    "clue": "Silikatischer Edelstein",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "NATURFÖRDER",
+    "clue": "(fiktiv) Förderprogramm für Natur",
+    "difficulty": "mittel",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "ALLUVIAL",
+    "clue": "Vom Ablagerungssediment stammend (geom.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "ANTHROPOGEN",
+    "clue": "Vom Menschen verursacht (fachl.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Umwelt"
+    ]
+  },
+  {
+    "term": "AUTOCHTHON",
+    "clue": "Ursprünglich in Gebiet vorkommend",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "BENTHISCH",
+    "clue": "Zum Meeresboden gehörend",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Meeresbiologie"
+    ]
+  },
+  {
+    "term": "CATEN",
+    "clue": "Abfolge von Böden am Hang (Bodenkunde)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Bodenkunde"
+    ]
+  },
+  {
+    "term": "CENOSIS",
+    "clue": "Gesamtorganisation von Pflanzen- und Tiergemeinschaften",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "CHLOROPHYLL",
+    "clue": "Grüner Pflanzenfarbstoff",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "COENOSE",
+    "clue": "Lebensgemeinschaft (synonym)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "DETRITUS",
+    "clue": "Zerfallene organische Substanz",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "EPIBIONT",
+    "clue": "Organismus, der auf einem anderen lebt",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "EPIFAUNAL",
+    "clue": "An der Oberfläche des Meeresbodens lebend",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Meeresbiologie"
+    ]
+  },
+  {
+    "term": "EUSTATISCH",
+    "clue": "Weltweiter Meeresspiegelwechsel (fach.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "EXARATION",
+    "clue": "Auswaschung von Böden durch Wasser",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Bodenkunde"
+    ]
+  },
+  {
+    "term": "FENSTERSTURZ",
+    "clue": "(regional) Geologische Bezeichnung",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Region"
+    ]
+  },
+  {
+    "term": "FLOREAT",
+    "clue": "(lat.) Florenbestand; Pflanzenbestand",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "GLEBA",
+    "clue": "Pilzfruchtkörper-Material (mykol.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Mykologie"
+    ]
+  },
+  {
+    "term": "HALOCLINE",
+    "clue": "Schicht mit Salzgradient im Meer",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Meereskunde"
+    ]
+  },
+  {
+    "term": "HEMEROB",
+    "clue": "Durch Menschen geprägte Landschaftsbewohner",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "HYDROGRAFIE",
+    "clue": "Kartierung von Gewässern",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "HYDROPHIL",
+    "clue": "Wasserliebend (Pfl./Pilz)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "ICHNOFOSSIL",
+    "clue": "Versteinerte Spuren von Lebewesen",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Paläontologie"
+    ]
+  },
+  {
+    "term": "ISOBAR",
+    "clue": "Linie gleicher Luftdruckwerte",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Wetter"
+    ]
+  },
+  {
+    "term": "ISODYNAMIK",
+    "clue": "Physikalischer Begriff (geom.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "KRIOSPHÄRE",
+    "clue": "Gefrorene Anteile der Erde (Fachw.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geowissenschaft"
+    ]
+  },
+  {
+    "term": "LIMNOLOGIE",
+    "clue": "Wissenschaft der Binnengewässer",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "LITTORAL",
+    "clue": "Küstenzone zwischen Ebbe und Flut",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Meereskunde"
+    ]
+  },
+  {
+    "term": "LUSTRA",
+    "clue": "Mehrjährige Zeitperiode (geol.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "NEKRON",
+    "clue": "Tote organische Substanz (fachl.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "NUTRIENT",
+    "clue": "Nährstoff (engl. Lehnw.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "OIKOS",
+    "clue": "(griech.) Haus; Grundlage für Ökologie-Begriffe",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Etymologie"
+    ]
+  },
+  {
+    "term": "PALAEO",
+    "clue": "(Präfix) Alt-, urzeitlich",
+    "difficulty": "schwer",
+    "tags": [
+      "Präfix",
+      "Paläontologie"
+    ]
+  },
+  {
+    "term": "PEDOLOGIE",
+    "clue": "Bodenkunde als Wissenschaft",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Bodenkunde"
+    ]
+  },
+  {
+    "term": "PHOTOPHIL",
+    "clue": "Lichtliebend (Pfl./Organismus)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "PIPERAZIN",
+    "clue": "Chemische Verbindung (umweltchem.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Chemie"
+    ]
+  },
+  {
+    "term": "PORE",
+    "clue": "Kleine Öffnung in Material/Organismen",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "PROPHYT",
+    "clue": "Frühstadium von Algenbesatz (fachl.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "PSAMMOPHILE",
+    "clue": "Sandliebende Art (lat.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "PYROKLAST",
+    "clue": "Vulkanisches Auswurfmaterial",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "REKULTIVIEREN",
+    "clue": "Wiederherstellung gestörter Landschaften",
+    "difficulty": "schwer",
+    "tags": [
+      "Verb",
+      "Umwelt"
+    ]
+  },
+  {
+    "term": "SAXICOLA",
+    "clue": "(Gattungsname) Felsbewohnende Vögel",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "SCHELF",
+    "clue": "Kontinentalschelf im Meer",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Meereskunde"
+    ]
+  },
+  {
+    "term": "SEISMIK",
+    "clue": "Erdbebenbezogen",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "SOMATOMORPH",
+    "clue": "Körperformbezogen (biol.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "SPOROPHYT",
+    "clue": "Sporentragende Phase von Pflanzen",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "STENOXEN",
+    "clue": "Arten mit enger ökologischer Toleranz",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "STRATIGRAFIE",
+    "clue": "Schichtenlehre der Erde",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "SUBSTRAT",
+    "clue": "Unterlage für Organismen oder Reaktionen",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "SYNANTHROP",
+    "clue": "An menschliche Siedlungen angepasste Art",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "TARDIGRADE",
+    "clue": "Bärtierchen; mikroskopisch zähes Tier",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "TELEOSMOTISCH",
+    "clue": "Durch Fernwirkung osmotisch beeinflusst",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "THERMOKLINE",
+    "clue": "Sprungschicht der Temperatur im Wasser",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Meereskunde"
+    ]
+  },
+  {
+    "term": "TROPHIELEVEL",
+    "clue": "Ernährungsstufe in einem Ökosystem",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "TROPHOBIONT",
+    "clue": "Organismus in bestimmten Ernährungsbeziehungen",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "TURFABBAU",
+    "clue": "Entnahme von Torf aus Mooren",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Umwelt"
+    ]
+  },
+  {
+    "term": "VIREN",
+    "clue": "Kleinstlebewesen, oft Krankheitserreger",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "XEROPHYTIE",
+    "clue": "Anpassungsform an Trockenheit (fach.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "ZONATION",
+    "clue": "Räumliche Gliederung von Lebensräumen",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "ZOOPLANKTON",
+    "clue": "Tiere im Plankton",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Meeresbiologie"
+    ]
+  },
+  {
+    "term": "ÄHRLICH",
+    "clue": "(adj., geol.) Jährlich wiederkehrend",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "ÄDAPHON",
+    "clue": "Bodenbewohner (fachl.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Bodenkunde"
+    ]
+  },
+  {
+    "term": "ÄOLISCH",
+    "clue": "Durch Wind geformt",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "ÄQUATORIAL",
+    "clue": "In der Äquatorregion gelegen",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "ALUVIALBILDUNG",
+    "clue": "Sedimentansammlung durch Flüsse",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "AMPHIBIEN",
+    "clue": "Lurche: Frosch, Salamander usw.",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "ANABIOSE",
+    "clue": "Ruhezustand bei extremen Bedingungen",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "ANEMOTAXIS",
+    "clue": "Windgesteuerte Ausbreitung von Samen",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "ANTHROPOZÄN",
+    "clue": "Erdzeitalter menschlichen Einflusses",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geowissenschaft"
+    ]
+  },
+  {
+    "term": "APOZON",
+    "clue": "Entwicklungszone in Biotopen (fach.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "ARIDITÄT",
+    "clue": "Mass der Trockenheit eines Klimas",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Klimatologie"
+    ]
+  },
+  {
+    "term": "ARENIT",
+    "clue": "Sandsteinart",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "BASALTMASSE",
+    "clue": "Magmaerklerter Basaltkörper",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "BIOINDIKATOR",
+    "clue": "Organismus zeigt Umweltzustand an",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "CHLORID",
+    "clue": "Salzion in Meerwasser",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Chemie"
+    ]
+  },
+  {
+    "term": "COCCIDIA",
+    "clue": "Einzellige Parasiten",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "DENDROCHRONOLOGIE",
+    "clue": "Jahresringdatierung von Bäumen",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Dendrologie"
+    ]
+  },
+  {
+    "term": "DIVERGENZ",
+    "clue": "Auseinanderentwicklung von Arten",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "DYSGENETISCH",
+    "clue": "Fehlentwicklung (fachl.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "ECOREGION",
+    "clue": "Grossräumige Ökologische Region (E.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "EPIGENESE",
+    "clue": "Entwicklungsvorgang in Organismen",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "EPIGEISCH",
+    "clue": "Auf der Erdoberfläche stattfindend",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "FENNO",
+    "clue": "Bezug zur borealen Zone (kurz)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "FLUVIAL",
+    "clue": "Vom Fluss stammend",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "GEOMORPH",
+    "clue": "Die Formen der Erdoberfläche betreffend",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "GIGANTOTHERMY",
+    "clue": "Stoffwechseltyp grosser Tiere (fachl.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "HALOPHIL",
+    "clue": "Salzliebend (Organismen)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "HEMISPHÄRE",
+    "clue": "Halbkugel der Erde",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "HETEROTROPH",
+    "clue": "Nichtselbsternährend (Organismus)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "HYDROLYSE",
+    "clue": "Wasserzersetzung von Stoffen",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Chemie"
+    ]
+  },
+  {
+    "term": "HYDROPHOB",
+    "clue": "Wasserabweisend",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Chemie"
+    ]
+  },
+  {
+    "term": "HYPSOMETRIE",
+    "clue": "Höhenmessung der Erdoberfläche",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geografie"
+    ]
+  },
+  {
+    "term": "ISOTOP",
+    "clue": "Atomvariante eines Elements",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Chemie"
+    ]
+  },
+  {
+    "term": "LACUSTRIN",
+    "clue": "See- bzw. seenbezogen",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "LIMNETIK",
+    "clue": "Lehre der stehenden Gewässer",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "MELANISMUS",
+    "clue": "Dunkle Farbvariante bei Tieren",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "MICROBENTHOS",
+    "clue": "Kleine Bodenorganismen im Meer",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Meeresbiologie"
+    ]
+  },
+  {
+    "term": "NEKROPHIL",
+    "clue": "Tote Substanz bevorzugend (Organismus)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "OLIGOTROPHIE",
+    "clue": "Nährstoffarmut (fachl.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "OSTRACOD",
+    "clue": "Kleiner Muschelkrebs (Wasserbewohner)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Zoologie"
+    ]
+  },
+  {
+    "term": "PALEOGENE",
+    "clue": "Geologische Periode (Erdgeschichte)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Paläontologie"
+    ]
+  },
+  {
+    "term": "PALYNOLOGIE",
+    "clue": "Studium von Pollen und Sporen",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "PEROXIDATION",
+    "clue": "Oxidation durch Peroxide (chem.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Chemie"
+    ]
+  },
+  {
+    "term": "PHENOTYP",
+    "clue": "Äusseres Erscheinungsbild eines Organismus",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "PIEZOMETER",
+    "clue": "Gerät zur Messung von Wasserdruck",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Hydrologie"
+    ]
+  },
+  {
+    "term": "PNEUMATOPHORE",
+    "clue": "Luftwurzel bei Mangroven",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "POLLENRIFLE",
+    "clue": "(fiktiv) Gerät zur Pollenerfassung",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "PROVENIENZ",
+    "clue": "Herkunft eines Sediments/Artefakts",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "QUICKCLAY",
+    "clue": "Schnell fließender Ton (engl.kurz)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "REKOLONISATION",
+    "clue": "Wiederbesiedelung eines Gebietes",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Ökologie"
+    ]
+  },
+  {
+    "term": "RHIZOSPHÄRE",
+    "clue": "Wurzelumfeld im Boden",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Bodenkunde"
+    ]
+  },
+  {
+    "term": "SCLERENCHYM",
+    "clue": "Festes Pflanzengewebe (bot.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Botanik"
+    ]
+  },
+  {
+    "term": "SEISMOLOGIE",
+    "clue": "Lehre der Erdbeben",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "SOMATIK",
+    "clue": "Körperbezogene Lehre (biol.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "STOCHASTISCH",
+    "clue": "Zufallsbedingt (statistisch)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Mathematik"
+    ]
+  },
+  {
+    "term": "TETHYS",
+    "clue": "Urmeer der Erdgeschichte",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Paläontologie"
+    ]
+  },
+  {
+    "term": "THERMOKARST",
+    "clue": "Erosion durch Auftauen von Permafrost",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Permafrostforschung"
+    ]
+  },
+  {
+    "term": "TURBIDIT",
+    "clue": "Schlammiger Unterwasserrutsch",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "ULTRAMAFISCH",
+    "clue": "Gestein mit sehr wenig Silikaten",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Geologie"
+    ]
+  },
+  {
+    "term": "VANADIUM",
+    "clue": "Chemisches Element im Boden",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Chemie"
+    ]
+  },
+  {
+    "term": "VIVIPAR",
+    "clue": "Lebendgebärend (biol.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "WÄRMESTROM",
+    "clue": "Transport von Wärmeenergie",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Physik"
+    ]
+  },
+  {
+    "term": "XANTHOPHYCEAE",
+    "clue": "Gruppe gelber Algen (fachl.)",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biologie"
+    ]
+  },
+  {
+    "term": "ZIRKULATION",
+    "clue": "Großräumige Luft- oder Wasserbewegung",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Meteorologie"
+    ]
+  },
+  {
+    "term": "ZOOGEOGRAPHIE",
+    "clue": "Verbreitung von Tieren geografisch",
+    "difficulty": "schwer",
+    "tags": [
+      "Substantiv",
+      "Biogeografie"
+    ]
+  },
+  {
+    "term": "ZYGOMORPH",
+    "clue": "(bot.) Spiegelbildliche Blütenstruktur",
+    "difficulty": "schwer",
+    "tags": [
+      "Adjektiv",
+      "Botanik"
+    ]
+  }
+]

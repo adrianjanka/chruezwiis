@@ -1,0 +1,5403 @@
+[
+  {
+    "term": "MALEREI",
+    "clue": "Kunst des Farbauftrags",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "SKULPTUR",
+    "clue": "Plastisches Kunstwerk",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "THEATER",
+    "clue": "Ort für Aufführungen",
+    "difficulty": "leicht",
+    "tags": [
+      "Bühne"
+    ]
+  },
+  {
+    "term": "BALLETT",
+    "clue": "Tanzkunst auf Spitze",
+    "difficulty": "leicht",
+    "tags": [
+      "Tanz"
+    ]
+  },
+  {
+    "term": "OPERA",
+    "clue": "Musikdrama mit Gesang",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "LIED",
+    "clue": "Kurzes Musikstück mit Text",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "KINO",
+    "clue": "Ort für Filmvorführungen",
+    "difficulty": "leicht",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "MUSEUM",
+    "clue": "Ort für Kunstsammlungen",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "BAND",
+    "clue": "Musikgruppe",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "BUCH",
+    "clue": "Gebundene Seiten",
+    "difficulty": "leicht",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "GEDICHT",
+    "clue": "Kunstvoller Text in Versen",
+    "difficulty": "leicht",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "TROMMEL",
+    "clue": "Schlaginstrument",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "STIFT",
+    "clue": "Zeichenwerkzeug",
+    "difficulty": "leicht",
+    "tags": [
+      "Zeichnen"
+    ]
+  },
+  {
+    "term": "BILD",
+    "clue": "Visuelle Darstellung",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "TANZ",
+    "clue": "Bewegung zur Musik",
+    "difficulty": "leicht",
+    "tags": [
+      "Tanz"
+    ]
+  },
+  {
+    "term": "FILM",
+    "clue": "Abfolge bewegter Bilder",
+    "difficulty": "leicht",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "FARBE",
+    "clue": "Gestaltungsmittel in der Kunst",
+    "difficulty": "leicht",
+    "tags": [
+      "Malerei"
+    ]
+  },
+  {
+    "term": "AKT",
+    "clue": "Darstellung nackter Figur",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "LYRIK",
+    "clue": "Dichtung in Versen",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "PROSA",
+    "clue": "Nichtgebundene Sprache",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "GRAFIK",
+    "clue": "Zweidimensionale Kunstform",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "ROMAN",
+    "clue": "Lange Erzählung",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "PUPILLE",
+    "clue": "Teil des Auges",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst",
+      "Anatomie"
+    ]
+  },
+  {
+    "term": "ORNAMENT",
+    "clue": "Dekoratives Muster",
+    "difficulty": "mittel",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "SKIZZE",
+    "clue": "Vorzeichnung",
+    "difficulty": "mittel",
+    "tags": [
+      "Zeichnen"
+    ]
+  },
+  {
+    "term": "ATELIER",
+    "clue": "Arbeitsraum von Kunstschaffenden",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "KAMERA",
+    "clue": "Gerät für Aufnahmen",
+    "difficulty": "mittel",
+    "tags": [
+      "Fotografie"
+    ]
+  },
+  {
+    "term": "SYMPHONIE",
+    "clue": "Mehrteilige Orchesterkomposition",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "KOMPOSITION",
+    "clue": "Anordnung von Elementen",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "PIGMENT",
+    "clue": "Farbgebender Stoff",
+    "difficulty": "mittel",
+    "tags": [
+      "Malerei"
+    ]
+  },
+  {
+    "term": "METRONOM",
+    "clue": "Taktgeber in der Musik",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "REZITATIV",
+    "clue": "Sprechgesang in Oper",
+    "difficulty": "schwer",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "STACCATO",
+    "clue": "Abgehackte Spielweise",
+    "difficulty": "schwer",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "MORÄNE",
+    "clue": "Gletscherschutt (bildlich in Kunst)",
+    "difficulty": "schwer",
+    "tags": [
+      "Symbolik"
+    ]
+  },
+  {
+    "term": "BAROCK",
+    "clue": "Epoche der Üppigkeit",
+    "difficulty": "mittel",
+    "tags": [
+      "Epoche"
+    ]
+  },
+  {
+    "term": "RENAISSANCE",
+    "clue": "Wiedergeburt der Antike",
+    "difficulty": "mittel",
+    "tags": [
+      "Epoche"
+    ]
+  },
+  {
+    "term": "KUBISMUS",
+    "clue": "Stilrichtung mit geometrischen Formen",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunststil"
+    ]
+  },
+  {
+    "term": "DADAISMUS",
+    "clue": "Kunstbewegung des Absurden",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunststil"
+    ]
+  },
+  {
+    "term": "FRESKO",
+    "clue": "Wandmalerei auf feuchtem Putz",
+    "difficulty": "mittel",
+    "tags": [
+      "Malerei"
+    ]
+  },
+  {
+    "term": "GOUACHE",
+    "clue": "Deckende Wasserfarbe",
+    "difficulty": "schwer",
+    "tags": [
+      "Malerei"
+    ]
+  },
+  {
+    "term": "COLLAGE",
+    "clue": "Bild aus ausgeschnittenen Teilen",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunsttechnik"
+    ]
+  },
+  {
+    "term": "INSTALLATION",
+    "clue": "Raumgreifendes Kunstwerk",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "LITHOGRAFIE",
+    "clue": "Steindruckverfahren",
+    "difficulty": "schwer",
+    "tags": [
+      "Drucktechnik"
+    ]
+  },
+  {
+    "term": "SONETT",
+    "clue": "Vierzehnzeiliges Gedicht",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "NOVELLE",
+    "clue": "Kurzroman",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "BALLADE",
+    "clue": "Erzählgedicht",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "KABARETT",
+    "clue": "Satirische Bühnenkunst",
+    "difficulty": "mittel",
+    "tags": [
+      "Bühne"
+    ]
+  },
+  {
+    "term": "MIME",
+    "clue": "Darsteller ohne Worte",
+    "difficulty": "mittel",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "DRAMATIK",
+    "clue": "Textgattung für Bühne",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "KULISSE",
+    "clue": "Bühnendekoration",
+    "difficulty": "leicht",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "AKUSTIK",
+    "clue": "Lehre vom Schall",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "TEMPO",
+    "clue": "Geschwindigkeit in Musik",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "MOTIV",
+    "clue": "Gestaltungseinheit",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "SYMBOL",
+    "clue": "Zeichen mit Bedeutung",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "IKONE",
+    "clue": "Heiligenbild",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "MONOLOG",
+    "clue": "Rede einer Figur",
+    "difficulty": "mittel",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "DIALOG",
+    "clue": "Gespräch zweier Figuren",
+    "difficulty": "leicht",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "SCHAUSPIEL",
+    "clue": "Theaterstück",
+    "difficulty": "leicht",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "TERRAKOTTA",
+    "clue": "Gebrannter Tonstoff",
+    "difficulty": "schwer",
+    "tags": [
+      "Material"
+    ]
+  },
+  {
+    "term": "MARMOR",
+    "clue": "Bildhauermaterial",
+    "difficulty": "leicht",
+    "tags": [
+      "Material"
+    ]
+  },
+  {
+    "term": "GALERIE",
+    "clue": "Ausstellungsraum",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "PORTFOLIO",
+    "clue": "Sammlung eigener Werke",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "KURATOR",
+    "clue": "Ausstellungsleiter",
+    "difficulty": "mittel",
+    "tags": [
+      "Museum"
+    ]
+  },
+  {
+    "term": "REZENSION",
+    "clue": "Kritische Besprechung",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "KRITIK",
+    "clue": "Beurteilung eines Werkes",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "INTENDANT",
+    "clue": "Leiter eines Theaters",
+    "difficulty": "schwer",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "KOSTÜM",
+    "clue": "Bühnenkleidung",
+    "difficulty": "leicht",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "MASKE",
+    "clue": "Gesichtsverkleidung",
+    "difficulty": "leicht",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "DRUCK",
+    "clue": "Vervielfältigungstechnik",
+    "difficulty": "mittel",
+    "tags": [
+      "Grafik"
+    ]
+  },
+  {
+    "term": "RADIERUNG",
+    "clue": "Tiefdrucktechnik",
+    "difficulty": "schwer",
+    "tags": [
+      "Grafik"
+    ]
+  },
+  {
+    "term": "AQUARELL",
+    "clue": "Transparente Maltechnik",
+    "difficulty": "mittel",
+    "tags": [
+      "Malerei"
+    ]
+  },
+  {
+    "term": "CHOREOGRAFIE",
+    "clue": "Tanzgestaltung",
+    "difficulty": "schwer",
+    "tags": [
+      "Tanz"
+    ]
+  },
+  {
+    "term": "EPOCHE",
+    "clue": "Zeitabschnitt der Kunst",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "SYMBOLIK",
+    "clue": "Lehre der Zeichen",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "MUSEOLOGIE",
+    "clue": "Wissenschaft der Museen",
+    "difficulty": "schwer",
+    "tags": [
+      "Museum"
+    ]
+  },
+  {
+    "term": "IKONOGRAFIE",
+    "clue": "Bilddeutung",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunstwissenschaft"
+    ]
+  },
+  {
+    "term": "PERSPEKTIVE",
+    "clue": "Raumdarstellung im Bild",
+    "difficulty": "mittel",
+    "tags": [
+      "Malerei"
+    ]
+  },
+  {
+    "term": "PFEIFER",
+    "clue": "Bläser auf schweizerisch",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Schweiz"
+    ]
+  },
+  {
+    "term": "JODEL",
+    "clue": "Alpiner Gesangsstil",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Schweiz"
+    ]
+  },
+  {
+    "term": "ZITHER",
+    "clue": "Saiteninstrument",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "DUDUK",
+    "clue": "Armenisches Blasinstrument",
+    "difficulty": "schwer",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "MANDALA",
+    "clue": "Symbolische Kreiszeichnung",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "KALLIGRAFIE",
+    "clue": "Schönschreibkunst",
+    "difficulty": "schwer",
+    "tags": [
+      "Schriftkunst"
+    ]
+  },
+  {
+    "term": "TAPISSERIE",
+    "clue": "Wandteppichkunst",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunsthandwerk"
+    ]
+  },
+  {
+    "term": "STOFF",
+    "clue": "Material oder Sujet",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "SKRIPT",
+    "clue": "Textgrundlage für Film oder Theater",
+    "difficulty": "mittel",
+    "tags": [
+      "Film",
+      "Theater"
+    ]
+  },
+  {
+    "term": "KAMERAOBJEKTIV",
+    "clue": "Linsensystem zur Abbildung",
+    "difficulty": "schwer",
+    "tags": [
+      "Fotografie"
+    ]
+  },
+  {
+    "term": "CINEMA",
+    "clue": "Filmkunst",
+    "difficulty": "leicht",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "DREHBUCH",
+    "clue": "Vorlage für Film",
+    "difficulty": "mittel",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "SCHNITT",
+    "clue": "Montage von Szenen",
+    "difficulty": "mittel",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "TONSPUR",
+    "clue": "Audioschicht im Film",
+    "difficulty": "mittel",
+    "tags": [
+      "Film",
+      "Ton"
+    ]
+  },
+  {
+    "term": "KAMERALEUTE",
+    "clue": "Filmtechniker*innen",
+    "difficulty": "mittel",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "TRAILER",
+    "clue": "Filmvorschau",
+    "difficulty": "leicht",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "REGISSEUR",
+    "clue": "Leiter einer Filmproduktion",
+    "difficulty": "mittel",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "KOMPARSE",
+    "clue": "Statist im Film",
+    "difficulty": "mittel",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "SOUNDTRACK",
+    "clue": "Filmmusik",
+    "difficulty": "leicht",
+    "tags": [
+      "Film",
+      "Musik"
+    ]
+  },
+  {
+    "term": "CREDITS",
+    "clue": "Namensliste am Filmende",
+    "difficulty": "leicht",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "DOKUMENTARFILM",
+    "clue": "Filmische Wirklichkeitsdarstellung",
+    "difficulty": "mittel",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "KURZFILM",
+    "clue": "Kurzes Filmformat",
+    "difficulty": "leicht",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "PRODUZENT",
+    "clue": "Finanzier eines Films",
+    "difficulty": "mittel",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "CAMEO",
+    "clue": "Kurzauftritt bekannter Person",
+    "difficulty": "mittel",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "BÜHNE",
+    "clue": "Ort der Aufführung",
+    "difficulty": "leicht",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "SPOTLIGHT",
+    "clue": "Bühnenscheinwerfer",
+    "difficulty": "leicht",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "ENSEMBLE",
+    "clue": "Gruppe von Darstellenden",
+    "difficulty": "mittel",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "TRAGÖDIE",
+    "clue": "Ernstes Bühnenstück",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "KOMÖDIE",
+    "clue": "Lustiges Theaterstück",
+    "difficulty": "leicht",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "REGIE",
+    "clue": "Künstlerische Leitung",
+    "difficulty": "leicht",
+    "tags": [
+      "Film",
+      "Theater"
+    ]
+  },
+  {
+    "term": "SCRIPTING",
+    "clue": "Schreiben von Drehtexten",
+    "difficulty": "mittel",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "DREHORT",
+    "clue": "Ort einer Filmaufnahme",
+    "difficulty": "leicht",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "KAMERAASSISTENT",
+    "clue": "Technische Unterstützung am Set",
+    "difficulty": "schwer",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "DUBBING",
+    "clue": "Synchronisierung von Stimmen",
+    "difficulty": "mittel",
+    "tags": [
+      "Film",
+      "Ton"
+    ]
+  },
+  {
+    "term": "MIKROFON",
+    "clue": "Gerät zur Tonaufnahme",
+    "difficulty": "leicht",
+    "tags": [
+      "Ton"
+    ]
+  },
+  {
+    "term": "SPRECHGESANG",
+    "clue": "Zwischen Sprache und Gesang",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "SOPRAN",
+    "clue": "Höchste Frauenstimme",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "ALT",
+    "clue": "Tiefer Frauenstimmtyp",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "TENOR",
+    "clue": "Hohe Männerstimme",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "BASS",
+    "clue": "Tiefe Männerstimme",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "DUETT",
+    "clue": "Gesang zu zweit",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "CHORAL",
+    "clue": "Kirchengesang",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "ORATORIUM",
+    "clue": "Grosses geistliches Musikwerk",
+    "difficulty": "schwer",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "KANTATE",
+    "clue": "Vokalwerk mit Instrumenten",
+    "difficulty": "schwer",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "PARTITUR",
+    "clue": "Gesamtnotation eines Werkes",
+    "difficulty": "schwer",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "STIMMUNG",
+    "clue": "Tonhöhenanpassung",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "SAITEN",
+    "clue": "Schwingende Drähte am Instrument",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "SCHLAGZEUG",
+    "clue": "Percussion-Instrumente",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "HARFE",
+    "clue": "Grosses Saiteninstrument",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "VIOLINE",
+    "clue": "Streichinstrument",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "BRATSCHE",
+    "clue": "Altvioline",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "CELLO",
+    "clue": "Tiefes Streichinstrument",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "KONTRABASS",
+    "clue": "Grösstes Streichinstrument",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "KLAVIER",
+    "clue": "Tasteninstrument",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "FLÜGEL",
+    "clue": "Grosses Klavier",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "ORGEL",
+    "clue": "Kircheninstrument mit Pfeifen",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "BLOCKFLÖTE",
+    "clue": "Einfaches Blasinstrument",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "KLARINETTE",
+    "clue": "Holzblasinstrument",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "OBOE",
+    "clue": "Doppelrohrblattinstrument",
+    "difficulty": "schwer",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "FAGOTT",
+    "clue": "Tiefes Holzblasinstrument",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "TROMPETE",
+    "clue": "Blechblasinstrument",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "POSAUNE",
+    "clue": "Ziehblasinstrument",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "TUBA",
+    "clue": "Tiefstes Blechblasinstrument",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "HORN",
+    "clue": "Gebogenes Blasinstrument",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "XYLOPHON",
+    "clue": "Holzstabspiel",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "PANFLÖTE",
+    "clue": "Pfeifeninstrument aus Röhren",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "DJEMBE",
+    "clue": "Afrikanische Trommel",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "MARIMBA",
+    "clue": "Holzklangstab-Instrument",
+    "difficulty": "schwer",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "SYNTHESIZER",
+    "clue": "Elektronisches Klanggerät",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Technik"
+    ]
+  },
+  {
+    "term": "SAMPLER",
+    "clue": "Gerät zur Tonwiedergabe",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Technik"
+    ]
+  },
+  {
+    "term": "TONSTUDIO",
+    "clue": "Aufnahmeraum für Musik",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Technik"
+    ]
+  },
+  {
+    "term": "MIXING",
+    "clue": "Abmischung von Tonspuren",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Technik"
+    ]
+  },
+  {
+    "term": "MASTERING",
+    "clue": "Endbearbeitung des Klangs",
+    "difficulty": "schwer",
+    "tags": [
+      "Musik",
+      "Technik"
+    ]
+  },
+  {
+    "term": "TRACK",
+    "clue": "Einzelner Musiktitel",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "ALBUM",
+    "clue": "Sammlung von Musikstücken",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "COVER",
+    "clue": "Neuinterpretation eines Songs",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "REMIX",
+    "clue": "Veränderte Musikversion",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "PLAYLIST",
+    "clue": "Sammlung digitaler Titel",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "STREAM",
+    "clue": "Digitale Wiedergabe",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Technik"
+    ]
+  },
+  {
+    "term": "VINYL",
+    "clue": "Schallplattenmaterial",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "PLATTENSPIELER",
+    "clue": "Gerät für Vinyl",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "TASCHE",
+    "clue": "Tragebehälter für Noten oder Kamera",
+    "difficulty": "leicht",
+    "tags": [
+      "Alltag"
+    ]
+  },
+  {
+    "term": "KASSETTE",
+    "clue": "Magnetbandmedium",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Technik"
+    ]
+  },
+  {
+    "term": "RADIO",
+    "clue": "Übertragungsgerät für Ton",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Medien"
+    ]
+  },
+  {
+    "term": "SENDER",
+    "clue": "Übertragungsstelle",
+    "difficulty": "leicht",
+    "tags": [
+      "Medien"
+    ]
+  },
+  {
+    "term": "ANTENNE",
+    "clue": "Empfangseinrichtung",
+    "difficulty": "mittel",
+    "tags": [
+      "Technik"
+    ]
+  },
+  {
+    "term": "MODERATION",
+    "clue": "Leitung einer Sendung",
+    "difficulty": "mittel",
+    "tags": [
+      "Medien"
+    ]
+  },
+  {
+    "term": "INTERVIEW",
+    "clue": "Befragung von Personen",
+    "difficulty": "leicht",
+    "tags": [
+      "Journalismus"
+    ]
+  },
+  {
+    "term": "REPORTAGE",
+    "clue": "Szenische Berichterstattung",
+    "difficulty": "mittel",
+    "tags": [
+      "Journalismus"
+    ]
+  },
+  {
+    "term": "KOLUMNE",
+    "clue": "Regelmässiger Meinungsbeitrag",
+    "difficulty": "mittel",
+    "tags": [
+      "Journalismus"
+    ]
+  },
+  {
+    "term": "ESSAY",
+    "clue": "Kurzer Argumentationstext",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "BIOGRAFIE",
+    "clue": "Lebensbeschreibung",
+    "difficulty": "leicht",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "AUTOBIOGRAFIE",
+    "clue": "Selbstverfasstes Lebenswerk",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "SATIRE",
+    "clue": "Spöttische Darstellungsform",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "PARODIE",
+    "clue": "Humorvolle Nachahmung",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "EPOSE",
+    "clue": "Langgedicht",
+    "difficulty": "schwer",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "TRAKTAT",
+    "clue": "Theoretische Abhandlung",
+    "difficulty": "schwer",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "KATALOG",
+    "clue": "Werkverzeichnis",
+    "difficulty": "leicht",
+    "tags": [
+      "Museum"
+    ]
+  },
+  {
+    "term": "WERKVERZEICHNIS",
+    "clue": "Liste aller Arbeiten",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "AUKTION",
+    "clue": "Versteigerung von Kunst",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunstmarkt"
+    ]
+  },
+  {
+    "term": "BIDDER",
+    "clue": "Mitbietende Person bei Auktion",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunsthandel"
+    ]
+  },
+  {
+    "term": "GALERIST",
+    "clue": "Betreiber einer Kunstgalerie",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunsthandel"
+    ]
+  },
+  {
+    "term": "PROVENIENZ",
+    "clue": "Herkunft eines Kunstwerks",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunstgeschichte"
+    ]
+  },
+  {
+    "term": "RELIKTE",
+    "clue": "Überreste früherer Epochen",
+    "difficulty": "mittel",
+    "tags": [
+      "Archäologie"
+    ]
+  },
+  {
+    "term": "ARCHIV",
+    "clue": "Sammlung historischer Dokumente",
+    "difficulty": "mittel",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "CHRONIK",
+    "clue": "Zeitliche Aufzeichnung",
+    "difficulty": "leicht",
+    "tags": [
+      "Geschichte"
+    ]
+  },
+  {
+    "term": "SYMBOLISMUS",
+    "clue": "Kunststil mit Sinnbildern",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunststil"
+    ]
+  },
+  {
+    "term": "REALISMUS",
+    "clue": "Darstellung der Wirklichkeit",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunststil"
+    ]
+  },
+  {
+    "term": "IMPRESSUM",
+    "clue": "Verlagsangabe",
+    "difficulty": "leicht",
+    "tags": [
+      "Publikation"
+    ]
+  },
+  {
+    "term": "ALLEGORIE",
+    "clue": "Bildhafte Darstellung abstrakter Ideen",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "MYTHOS",
+    "clue": "Überlieferte Erzählung",
+    "difficulty": "mittel",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "LEGENDEN",
+    "clue": "Wundersame Überlieferungen",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "SAGEN",
+    "clue": "Volkstümliche Erzählungen",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "RITUAL",
+    "clue": "Wiederkehrender Brauch",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "TRADITION",
+    "clue": "Überlieferte Gewohnheit",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "TRAUMLIED",
+    "clue": "Lied mit ruhigem Charakter",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "LIBRETTO",
+    "clue": "Text einer Oper",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "KONZERT",
+    "clue": "Musikaufführung",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "SINFONIE",
+    "clue": "Orchesterwerk mit Sätzen",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "FESTSPIEL",
+    "clue": "Feierliches Bühnenereignis",
+    "difficulty": "mittel",
+    "tags": [
+      "Bühne"
+    ]
+  },
+  {
+    "term": "SZENARIO",
+    "clue": "Ablaufplan für Aufführung",
+    "difficulty": "mittel",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "PROBE",
+    "clue": "Übung vor Aufführung",
+    "difficulty": "leicht",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "VORHANG",
+    "clue": "Trennt Bühne vom Publikum",
+    "difficulty": "leicht",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "SOUFFLEUR",
+    "clue": "Flüstert Text zur Hilfe",
+    "difficulty": "mittel",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "STÜCK",
+    "clue": "Bühnenwerk",
+    "difficulty": "leicht",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "BÜHNENBILD",
+    "clue": "Gestaltung des Bühnenraums",
+    "difficulty": "mittel",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "HINTERBÜHNE",
+    "clue": "Nicht sichtbarer Bühnenbereich",
+    "difficulty": "mittel",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "REGIEPULT",
+    "clue": "Steuerung für Licht und Ton",
+    "difficulty": "mittel",
+    "tags": [
+      "Theatertechnik"
+    ]
+  },
+  {
+    "term": "CUE",
+    "clue": "Einsatzzeichen",
+    "difficulty": "mittel",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "BESETZUNG",
+    "clue": "Liste der Darstellenden",
+    "difficulty": "leicht",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "REPLIK",
+    "clue": "Antwort im Dialog",
+    "difficulty": "mittel",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "PROLOG",
+    "clue": "Einleitung eines Werkes",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "EPILOG",
+    "clue": "Schlussteil eines Werkes",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "EXPOSITION",
+    "clue": "Einführender Teil",
+    "difficulty": "mittel",
+    "tags": [
+      "Theater",
+      "Musik"
+    ]
+  },
+  {
+    "term": "STEIGERUNG",
+    "clue": "Zuspitzung im Handlungsverlauf",
+    "difficulty": "leicht",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "KATASTROPHE",
+    "clue": "Tragischer Wendepunkt",
+    "difficulty": "mittel",
+    "tags": [
+      "Dramatik"
+    ]
+  },
+  {
+    "term": "KATHARSIS",
+    "clue": "Seelische Reinigung",
+    "difficulty": "schwer",
+    "tags": [
+      "Theater",
+      "Philosophie"
+    ]
+  },
+  {
+    "term": "PATHOS",
+    "clue": "Ergriffene Ausdrucksweise",
+    "difficulty": "mittel",
+    "tags": [
+      "Rhetorik"
+    ]
+  },
+  {
+    "term": "IRONIE",
+    "clue": "Verdeckter Spott",
+    "difficulty": "leicht",
+    "tags": [
+      "Sprache"
+    ]
+  },
+  {
+    "term": "METAPHER",
+    "clue": "Bildlicher Ausdruck",
+    "difficulty": "mittel",
+    "tags": [
+      "Sprache"
+    ]
+  },
+  {
+    "term": "HYPERBEL",
+    "clue": "Übertreibung als Stilmittel",
+    "difficulty": "mittel",
+    "tags": [
+      "Sprache"
+    ]
+  },
+  {
+    "term": "ALLITERATION",
+    "clue": "Gleicher Anlaut mehrerer Wörter",
+    "difficulty": "schwer",
+    "tags": [
+      "Sprache"
+    ]
+  },
+  {
+    "term": "ASSONANZ",
+    "clue": "Vokalgleichklang",
+    "difficulty": "schwer",
+    "tags": [
+      "Sprache"
+    ]
+  },
+  {
+    "term": "RHYTHMUS",
+    "clue": "Taktmässige Gliederung",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Sprache"
+    ]
+  },
+  {
+    "term": "MELANCHOLIE",
+    "clue": "Traurige Grundstimmung",
+    "difficulty": "mittel",
+    "tags": [
+      "Gefühl",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "INSPIRATION",
+    "clue": "Kreativer Einfall",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "INTUITION",
+    "clue": "Eingebung ohne Nachdenken",
+    "difficulty": "mittel",
+    "tags": [
+      "Psychologie",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "ÄSTHETIK",
+    "clue": "Lehre vom Schönen",
+    "difficulty": "mittel",
+    "tags": [
+      "Philosophie",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "SUBLIM",
+    "clue": "Erhaben, fein",
+    "difficulty": "schwer",
+    "tags": [
+      "Sprache"
+    ]
+  },
+  {
+    "term": "GENIUS",
+    "clue": "Schöpferische Begabung",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "MUSE",
+    "clue": "Inspirierende Gestalt",
+    "difficulty": "leicht",
+    "tags": [
+      "Mythologie"
+    ]
+  },
+  {
+    "term": "PATRON",
+    "clue": "Kunstförderer",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunsthandel"
+    ]
+  },
+  {
+    "term": "SPONSOR",
+    "clue": "Finanzielle Unterstützung",
+    "difficulty": "leicht",
+    "tags": [
+      "Kulturförderung"
+    ]
+  },
+  {
+    "term": "STIFTUNG",
+    "clue": "Institution zur Förderung",
+    "difficulty": "leicht",
+    "tags": [
+      "Kulturförderung"
+    ]
+  },
+  {
+    "term": "BIENNALE",
+    "clue": "Kunstereignis alle zwei Jahre",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunstmesse"
+    ]
+  },
+  {
+    "term": "KUNSTMARKT",
+    "clue": "Handel mit Kunstwerken",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunsthandel"
+    ]
+  },
+  {
+    "term": "KATALOGRAISONNÉ",
+    "clue": "Werkverzeichnis eines Künstlers",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunstgeschichte"
+    ]
+  },
+  {
+    "term": "IKONOKLASMUS",
+    "clue": "Bildersturm",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunstgeschichte"
+    ]
+  },
+  {
+    "term": "RELIEF",
+    "clue": "Erhabene Bildgestaltung",
+    "difficulty": "mittel",
+    "tags": [
+      "Bildhauerei"
+    ]
+  },
+  {
+    "term": "PLASTIK",
+    "clue": "Dreidimensionales Kunstwerk",
+    "difficulty": "leicht",
+    "tags": [
+      "Bildhauerei"
+    ]
+  },
+  {
+    "term": "ABSTRAKTION",
+    "clue": "Loslösung vom Gegenständlichen",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunststil"
+    ]
+  },
+  {
+    "term": "NATURALISMUS",
+    "clue": "Detailgetreue Darstellung",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunststil"
+    ]
+  },
+  {
+    "term": "SURREALISMUS",
+    "clue": "Traumhafte Kunstbewegung",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunststil"
+    ]
+  },
+  {
+    "term": "EXPRESSIONISMUS",
+    "clue": "Gefühlsbetonte Kunstrichtung",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunststil"
+    ]
+  },
+  {
+    "term": "MINIMALISMUS",
+    "clue": "Reduktion auf das Wesentliche",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunststil"
+    ]
+  },
+  {
+    "term": "POSTMODERNE",
+    "clue": "Epoche nach der Moderne",
+    "difficulty": "mittel",
+    "tags": [
+      "Epoche"
+    ]
+  },
+  {
+    "term": "POPART",
+    "clue": "Kunst mit Alltagsmotiven",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunststil"
+    ]
+  },
+  {
+    "term": "GRAFFITI",
+    "clue": "Wandmalerei im öffentlichen Raum",
+    "difficulty": "leicht",
+    "tags": [
+      "Streetart"
+    ]
+  },
+  {
+    "term": "STREETART",
+    "clue": "Kunst im Stadtraum",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "PERFORMANCE",
+    "clue": "Live-Kunstaktion",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "HAPPENING",
+    "clue": "Spontane Kunstaktion",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "BODYPAINTING",
+    "clue": "Bemalung des menschlichen Körpers",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "TATTOO",
+    "clue": "Körperbild durch Farbe",
+    "difficulty": "leicht",
+    "tags": [
+      "Körperkunst"
+    ]
+  },
+  {
+    "term": "PIERCING",
+    "clue": "Schmuck durch Hautöffnung",
+    "difficulty": "leicht",
+    "tags": [
+      "Körperkunst"
+    ]
+  },
+  {
+    "term": "MASKARADE",
+    "clue": "Verkleidungsspiel",
+    "difficulty": "mittel",
+    "tags": [
+      "Brauchtum"
+    ]
+  },
+  {
+    "term": "FASNACHT",
+    "clue": "Schweizer Karneval",
+    "difficulty": "leicht",
+    "tags": [
+      "Schweiz",
+      "Brauchtum"
+    ]
+  },
+  {
+    "term": "NARR",
+    "clue": "Spassmacher im Brauchtum",
+    "difficulty": "leicht",
+    "tags": [
+      "Brauchtum"
+    ]
+  },
+  {
+    "term": "LARVE",
+    "clue": "Maske an der Fasnacht",
+    "difficulty": "mittel",
+    "tags": [
+      "Schweiz",
+      "Brauchtum"
+    ]
+  },
+  {
+    "term": "SCHOTTISCH",
+    "clue": "Europäischer Volkstanz",
+    "difficulty": "mittel",
+    "tags": [
+      "Tanz"
+    ]
+  },
+  {
+    "term": "POLKA",
+    "clue": "Tschechischer Paartanz",
+    "difficulty": "mittel",
+    "tags": [
+      "Tanz"
+    ]
+  },
+  {
+    "term": "WALZER",
+    "clue": "Dreivierteltakt-Tanz",
+    "difficulty": "leicht",
+    "tags": [
+      "Tanz"
+    ]
+  },
+  {
+    "term": "SAMBA",
+    "clue": "Brasilianischer Tanz",
+    "difficulty": "leicht",
+    "tags": [
+      "Tanz"
+    ]
+  },
+  {
+    "term": "FLAMENCO",
+    "clue": "Spanischer Tanzstil",
+    "difficulty": "mittel",
+    "tags": [
+      "Tanz"
+    ]
+  },
+  {
+    "term": "MAZURKA",
+    "clue": "Polnischer Tanz",
+    "difficulty": "schwer",
+    "tags": [
+      "Tanz"
+    ]
+  },
+  {
+    "term": "PASODOBLE",
+    "clue": "Spanischer Marschtanz",
+    "difficulty": "schwer",
+    "tags": [
+      "Tanz"
+    ]
+  },
+  {
+    "term": "CHACHACHA",
+    "clue": "Lateinamerikanischer Tanz",
+    "difficulty": "mittel",
+    "tags": [
+      "Tanz"
+    ]
+  },
+  {
+    "term": "TANGO",
+    "clue": "Argentinischer Paartanz",
+    "difficulty": "leicht",
+    "tags": [
+      "Tanz"
+    ]
+  },
+  {
+    "term": "RUMBA",
+    "clue": "Kubanischer Tanz",
+    "difficulty": "leicht",
+    "tags": [
+      "Tanz"
+    ]
+  },
+  {
+    "term": "DISCOFOX",
+    "clue": "Tanz aus den 1970ern",
+    "difficulty": "mittel",
+    "tags": [
+      "Tanz"
+    ]
+  },
+  {
+    "term": "BREAKDANCE",
+    "clue": "Akrobatischer Straßentanz",
+    "difficulty": "mittel",
+    "tags": [
+      "Tanz"
+    ]
+  },
+  {
+    "term": "VOLKSMUSIK",
+    "clue": "Traditionelle Musikform",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Schweiz"
+    ]
+  },
+  {
+    "term": "SCHALMEI",
+    "clue": "Altes Blasinstrument",
+    "difficulty": "schwer",
+    "tags": [
+      "Musikgeschichte"
+    ]
+  },
+  {
+    "term": "VIOLA",
+    "clue": "Altinstrument der Streicher",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "FLÖTE",
+    "clue": "Blasinstrument ohne Rohrblatt",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "GONG",
+    "clue": "Metallscheibe mit tiefem Klang",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "TAMBURIN",
+    "clue": "Rahmentrommel mit Schellen",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "ZUGPOSAUNE",
+    "clue": "Blechblasinstrument mit gleitendem Zug",
+    "difficulty": "schwer",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "SITAR",
+    "clue": "Indisches Zupfinstrument",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Asien"
+    ]
+  },
+  {
+    "term": "KOTO",
+    "clue": "Japanisches Saiteninstrument",
+    "difficulty": "schwer",
+    "tags": [
+      "Musik",
+      "Asien"
+    ]
+  },
+  {
+    "term": "GUSLI",
+    "clue": "Russisches Zupfinstrument",
+    "difficulty": "schwer",
+    "tags": [
+      "Musik",
+      "Europa"
+    ]
+  },
+  {
+    "term": "BALALAIKA",
+    "clue": "Russisches Volksinstrument",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Europa"
+    ]
+  },
+  {
+    "term": "BAGPIPE",
+    "clue": "Schottischer Dudelsack",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Europa"
+    ]
+  },
+  {
+    "term": "ALPHORN",
+    "clue": "Schweizer Blasinstrument",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Schweiz"
+    ]
+  },
+  {
+    "term": "HACKBRETT",
+    "clue": "Saiteninstrument mit Klöppeln",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Alpen"
+    ]
+  },
+  {
+    "term": "SCHWYZERÖRGELI",
+    "clue": "Schweizer Akkordeon",
+    "difficulty": "schwer",
+    "tags": [
+      "Musik",
+      "Schweiz"
+    ]
+  },
+  {
+    "term": "ORGANIST",
+    "clue": "Spieler einer Orgel",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "KAPELLMEISTER",
+    "clue": "Leiter eines Orchesters",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "DIRIGENT",
+    "clue": "Leiter des Orchesters",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "KOMPONIST",
+    "clue": "Musikschaffende Person",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "MEZZOSOPRAN",
+    "clue": "Mittlere Frauenstimme",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "BARITON",
+    "clue": "Mittlere Männerstimme",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "CHOR",
+    "clue": "Gruppe Singender",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "ENSEMBLES",
+    "clue": "Musikgruppen",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "QUARTETT",
+    "clue": "Vierköpfige Musikgruppe",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "SOLO",
+    "clue": "Einzeldarbietung",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "IMPROVISATION",
+    "clue": "Spontanes Gestalten",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Theater"
+    ]
+  },
+  {
+    "term": "JAZZ",
+    "clue": "Musikrichtung mit Improvisation",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "BLUES",
+    "clue": "Melancholische Musikrichtung",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "SWING",
+    "clue": "Rhythmische Jazzform",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "RAGTIME",
+    "clue": "Früher Jazzstil",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "SOUL",
+    "clue": "US-Musikstil mit Gefühl",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "FUNK",
+    "clue": "Groovige Musikrichtung",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "REGGAE",
+    "clue": "Jamaikanischer Musikstil",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "HIPHOP",
+    "clue": "Kultur mit Rap und Tanz",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "RAP",
+    "clue": "Sprechgesang",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "GRAFFITIART",
+    "clue": "Visuelle Ausdrucksform im öffentlichen Raum",
+    "difficulty": "mittel",
+    "tags": [
+      "Streetart"
+    ]
+  },
+  {
+    "term": "SAMPLING",
+    "clue": "Wiederverwendung von Tonaufnahmen",
+    "difficulty": "mittel",
+    "tags": [
+      "Musikproduktion"
+    ]
+  },
+  {
+    "term": "SCRATCHEN",
+    "clue": "DJ-Technik mit Platten",
+    "difficulty": "mittel",
+    "tags": [
+      "Musikproduktion"
+    ]
+  },
+  {
+    "term": "ECHO",
+    "clue": "Wiederhall des Tons",
+    "difficulty": "leicht",
+    "tags": [
+      "Akustik"
+    ]
+  },
+  {
+    "term": "REVERB",
+    "clue": "Nachhall-Effekt",
+    "difficulty": "mittel",
+    "tags": [
+      "Tonstudio"
+    ]
+  },
+  {
+    "term": "FADER",
+    "clue": "Regler im Mischpult",
+    "difficulty": "leicht",
+    "tags": [
+      "Tonstudio"
+    ]
+  },
+  {
+    "term": "MIXER",
+    "clue": "Mischpultbediener",
+    "difficulty": "leicht",
+    "tags": [
+      "Tonstudio"
+    ]
+  },
+  {
+    "term": "TONTECHNIK",
+    "clue": "Bereich der Klangaufnahme",
+    "difficulty": "mittel",
+    "tags": [
+      "Technik"
+    ]
+  },
+  {
+    "term": "STUDIO",
+    "clue": "Raum für Ton- oder Filmproduktion",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Film"
+    ]
+  },
+  {
+    "term": "MICROFON",
+    "clue": "Gerät zur Schallaufnahme",
+    "difficulty": "leicht",
+    "tags": [
+      "Ton"
+    ]
+  },
+  {
+    "term": "KABEL",
+    "clue": "Leitung für Strom oder Ton",
+    "difficulty": "leicht",
+    "tags": [
+      "Technik"
+    ]
+  },
+  {
+    "term": "VERSTÄRKER",
+    "clue": "Gerät zur Tonverstärkung",
+    "difficulty": "mittel",
+    "tags": [
+      "Musiktechnik"
+    ]
+  },
+  {
+    "term": "BOXEN",
+    "clue": "Lautsprecher",
+    "difficulty": "leicht",
+    "tags": [
+      "Musiktechnik"
+    ]
+  },
+  {
+    "term": "AMPLIFIER",
+    "clue": "Englisches Wort für Verstärker",
+    "difficulty": "mittel",
+    "tags": [
+      "Musiktechnik"
+    ]
+  },
+  {
+    "term": "FEEDBACK",
+    "clue": "Rückkopplung im Ton",
+    "difficulty": "mittel",
+    "tags": [
+      "Tonstudio"
+    ]
+  },
+  {
+    "term": "MONITOR",
+    "clue": "Kontrolllautsprecher",
+    "difficulty": "leicht",
+    "tags": [
+      "Tonstudio"
+    ]
+  },
+  {
+    "term": "SOUNDENGINEER",
+    "clue": "Toningenieur",
+    "difficulty": "schwer",
+    "tags": [
+      "Tonstudio"
+    ]
+  },
+  {
+    "term": "TAPERECORDER",
+    "clue": "Gerät zur Magnetbandaufnahme",
+    "difficulty": "schwer",
+    "tags": [
+      "Tonstudio"
+    ]
+  },
+  {
+    "term": "EQUALIZER",
+    "clue": "Frequenzregler für Klang",
+    "difficulty": "mittel",
+    "tags": [
+      "Musiktechnik"
+    ]
+  },
+  {
+    "term": "DRUMCOMPUTER",
+    "clue": "Gerät für Schlagzeugrhythmen",
+    "difficulty": "schwer",
+    "tags": [
+      "Musiktechnik"
+    ]
+  },
+  {
+    "term": "BEATMAKER",
+    "clue": "Produzent rhythmischer Musik",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "DJ",
+    "clue": "Person, die Musik auflegt",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Clubkultur"
+    ]
+  },
+  {
+    "term": "TURNTABLE",
+    "clue": "Plattenspieler im DJ-Einsatz",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Technik"
+    ]
+  },
+  {
+    "term": "SCRATCHING",
+    "clue": "DJ-Technik mit Vinylplatten",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Technik"
+    ]
+  },
+  {
+    "term": "LAUTSPRECHER",
+    "clue": "Gerät zur Schallerzeugung",
+    "difficulty": "leicht",
+    "tags": [
+      "Musiktechnik"
+    ]
+  },
+  {
+    "term": "HEADSET",
+    "clue": "Kopfhörer mit Mikrofon",
+    "difficulty": "leicht",
+    "tags": [
+      "Audio"
+    ]
+  },
+  {
+    "term": "PODCAST",
+    "clue": "Online-Audiosendung",
+    "difficulty": "leicht",
+    "tags": [
+      "Medien",
+      "Audio"
+    ]
+  },
+  {
+    "term": "SPOT",
+    "clue": "Kurzer Werbefilm",
+    "difficulty": "leicht",
+    "tags": [
+      "Film",
+      "Medien"
+    ]
+  },
+  {
+    "term": "LANGFILM",
+    "clue": "Spielfilm in voller Länge",
+    "difficulty": "leicht",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "CINEMATOGRAF",
+    "clue": "Frühes Filmaufnahmegerät",
+    "difficulty": "schwer",
+    "tags": [
+      "Filmgeschichte"
+    ]
+  },
+  {
+    "term": "ANIMATION",
+    "clue": "Bewegte Bilddarstellung",
+    "difficulty": "mittel",
+    "tags": [
+      "Film",
+      "Design"
+    ]
+  },
+  {
+    "term": "STOPMOTION",
+    "clue": "Animationsmethode mit Einzelbildern",
+    "difficulty": "mittel",
+    "tags": [
+      "Filmtechnik"
+    ]
+  },
+  {
+    "term": "FRAME",
+    "clue": "Einzelbild im Film",
+    "difficulty": "leicht",
+    "tags": [
+      "Filmtechnik"
+    ]
+  },
+  {
+    "term": "SCHNITTTECHNIK",
+    "clue": "Art der Szenenmontage",
+    "difficulty": "mittel",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "ZEITLUPE",
+    "clue": "Langsame Filmwiedergabe",
+    "difficulty": "leicht",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "MONTAGE",
+    "clue": "Zusammenfügen von Szenen",
+    "difficulty": "mittel",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "KAMERAFAHRT",
+    "clue": "Bewegung der Kamera",
+    "difficulty": "mittel",
+    "tags": [
+      "Filmtechnik"
+    ]
+  },
+  {
+    "term": "PERSPEKTIVWECHSEL",
+    "clue": "Änderung des Blickwinkels",
+    "difficulty": "schwer",
+    "tags": [
+      "Film",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "CLOSEUP",
+    "clue": "Nahe Kameraeinstellung",
+    "difficulty": "leicht",
+    "tags": [
+      "Filmtechnik"
+    ]
+  },
+  {
+    "term": "PANORAMA",
+    "clue": "Weite Ansicht",
+    "difficulty": "leicht",
+    "tags": [
+      "Fotografie",
+      "Film"
+    ]
+  },
+  {
+    "term": "BILDRAHMEN",
+    "clue": "Begrenzung eines Bildes",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "KONTRAST",
+    "clue": "Unterschied in Helligkeit oder Farbe",
+    "difficulty": "leicht",
+    "tags": [
+      "Gestaltung"
+    ]
+  },
+  {
+    "term": "FARBTON",
+    "clue": "Variante einer Farbe",
+    "difficulty": "leicht",
+    "tags": [
+      "Malerei"
+    ]
+  },
+  {
+    "term": "SATURATION",
+    "clue": "Farbintensität",
+    "difficulty": "mittel",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "HARMONIE",
+    "clue": "Wohlklang oder Ausgewogenheit",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Gestaltung"
+    ]
+  },
+  {
+    "term": "DISSONANZ",
+    "clue": "Unangenehmer Klang",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "TONLEITER",
+    "clue": "Folge geordneter Töne",
+    "difficulty": "leicht",
+    "tags": [
+      "Musiktheorie"
+    ]
+  },
+  {
+    "term": "MOLL",
+    "clue": "Tonart mit traurigem Klang",
+    "difficulty": "leicht",
+    "tags": [
+      "Musiktheorie"
+    ]
+  },
+  {
+    "term": "DUR",
+    "clue": "Tonart mit hellem Klang",
+    "difficulty": "leicht",
+    "tags": [
+      "Musiktheorie"
+    ]
+  },
+  {
+    "term": "INTERVALL",
+    "clue": "Tonabstand",
+    "difficulty": "mittel",
+    "tags": [
+      "Musiktheorie"
+    ]
+  },
+  {
+    "term": "AKKORD",
+    "clue": "Mehrere Töne gleichzeitig",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "MODULATION",
+    "clue": "Wechsel der Tonart",
+    "difficulty": "mittel",
+    "tags": [
+      "Musiktheorie"
+    ]
+  },
+  {
+    "term": "KLANGFARBE",
+    "clue": "Charakter eines Tons",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "TONALITÄT",
+    "clue": "Zentrum eines Musikstücks",
+    "difficulty": "schwer",
+    "tags": [
+      "Musiktheorie"
+    ]
+  },
+  {
+    "term": "TITELBLATT",
+    "clue": "Erste Seite eines Buches",
+    "difficulty": "leicht",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "INHALTSVERZEICHNIS",
+    "clue": "Liste der Kapitel",
+    "difficulty": "leicht",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "ANHANG",
+    "clue": "Ergänzender Buchteil",
+    "difficulty": "leicht",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "VORWORT",
+    "clue": "Einleitung von Autor*in",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "NACHWORT",
+    "clue": "Abschlussbemerkung",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "BUCHRÜCKEN",
+    "clue": "Seitenteil eines Buches",
+    "difficulty": "leicht",
+    "tags": [
+      "Buchgestaltung"
+    ]
+  },
+  {
+    "term": "SCHRIFTSETZER",
+    "clue": "Person für Buchdruck",
+    "difficulty": "schwer",
+    "tags": [
+      "Druck"
+    ]
+  },
+  {
+    "term": "TYPOGRAFIE",
+    "clue": "Gestaltung mit Schrift",
+    "difficulty": "mittel",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "SATZSPIEGEL",
+    "clue": "Anordnung des Textblocks",
+    "difficulty": "schwer",
+    "tags": [
+      "Buchgestaltung"
+    ]
+  },
+  {
+    "term": "DRUCKPLATTE",
+    "clue": "Träger für Druckfarbe",
+    "difficulty": "mittel",
+    "tags": [
+      "Drucktechnik"
+    ]
+  },
+  {
+    "term": "OFFSET",
+    "clue": "Druckverfahren mit Zwischenträger",
+    "difficulty": "mittel",
+    "tags": [
+      "Drucktechnik"
+    ]
+  },
+  {
+    "term": "LINOLSCHNITT",
+    "clue": "Hochdrucktechnik mit Linoleum",
+    "difficulty": "mittel",
+    "tags": [
+      "Drucktechnik"
+    ]
+  },
+  {
+    "term": "HOLZSCHNITT",
+    "clue": "Drucktechnik mit Holzplatte",
+    "difficulty": "mittel",
+    "tags": [
+      "Drucktechnik"
+    ]
+  },
+  {
+    "term": "SIEBDRUCK",
+    "clue": "Druck durch Schablone",
+    "difficulty": "mittel",
+    "tags": [
+      "Drucktechnik"
+    ]
+  },
+  {
+    "term": "MONOTYPIE",
+    "clue": "Einmaliger Druck",
+    "difficulty": "schwer",
+    "tags": [
+      "Drucktechnik"
+    ]
+  },
+  {
+    "term": "GELDRUCK",
+    "clue": "Fälschung oder Herstellung von Banknoten",
+    "difficulty": "schwer",
+    "tags": [
+      "Drucktechnik"
+    ]
+  },
+  {
+    "term": "GRAUSTUFE",
+    "clue": "Zwischenwert zwischen Schwarz und Weiß",
+    "difficulty": "leicht",
+    "tags": [
+      "Fotografie"
+    ]
+  },
+  {
+    "term": "KONTRASTFILTER",
+    "clue": "Verstärkt Unterschiede im Bild",
+    "difficulty": "schwer",
+    "tags": [
+      "Fotografie"
+    ]
+  },
+  {
+    "term": "NEGATIV",
+    "clue": "Umgekehrtes Filmabbild",
+    "difficulty": "leicht",
+    "tags": [
+      "Fotografie"
+    ]
+  },
+  {
+    "term": "DUNKELKAMMER",
+    "clue": "Raum für Filmentwicklung",
+    "difficulty": "mittel",
+    "tags": [
+      "Fotografie"
+    ]
+  },
+  {
+    "term": "VERGRÖSSERER",
+    "clue": "Gerät zur Projektion von Negativen",
+    "difficulty": "mittel",
+    "tags": [
+      "Fotografie"
+    ]
+  },
+  {
+    "term": "FIXIERBAD",
+    "clue": "Chemikalie für Fotoprozess",
+    "difficulty": "schwer",
+    "tags": [
+      "Fotografie"
+    ]
+  },
+  {
+    "term": "BILDKORN",
+    "clue": "Struktur von Filmmaterial",
+    "difficulty": "mittel",
+    "tags": [
+      "Fotografie"
+    ]
+  },
+  {
+    "term": "DIAPOSITIV",
+    "clue": "Positiv auf Film",
+    "difficulty": "mittel",
+    "tags": [
+      "Fotografie"
+    ]
+  },
+  {
+    "term": "LEINWAND",
+    "clue": "Malgrund aus Stoff",
+    "difficulty": "leicht",
+    "tags": [
+      "Malerei"
+    ]
+  },
+  {
+    "term": "KEILRAHMEN",
+    "clue": "Spannrahmen für Leinwand",
+    "difficulty": "mittel",
+    "tags": [
+      "Malerei"
+    ]
+  },
+  {
+    "term": "ÖLFARBE",
+    "clue": "Langsam trocknende Farbe",
+    "difficulty": "leicht",
+    "tags": [
+      "Malerei"
+    ]
+  },
+  {
+    "term": "TEMPERA",
+    "clue": "Emulsionsfarbe der alten Meister",
+    "difficulty": "schwer",
+    "tags": [
+      "Maltechnik"
+    ]
+  },
+  {
+    "term": "PALETTE",
+    "clue": "Mischfläche für Farben",
+    "difficulty": "leicht",
+    "tags": [
+      "Malerei"
+    ]
+  },
+  {
+    "term": "PINSELSTRICH",
+    "clue": "Spur des Werkzeugs",
+    "difficulty": "mittel",
+    "tags": [
+      "Malerei"
+    ]
+  },
+  {
+    "term": "LASUR",
+    "clue": "Transparente Farbschicht",
+    "difficulty": "mittel",
+    "tags": [
+      "Malerei"
+    ]
+  },
+  {
+    "term": "SCHATTIERUNG",
+    "clue": "Übergang von hell zu dunkel",
+    "difficulty": "leicht",
+    "tags": [
+      "Malerei"
+    ]
+  },
+  {
+    "term": "GLASUR",
+    "clue": "Überzug bei Keramik",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunsthandwerk"
+    ]
+  },
+  {
+    "term": "KERAMIK",
+    "clue": "Brennbarer Tonwerkstoff",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunsthandwerk"
+    ]
+  },
+  {
+    "term": "PORZELLAN",
+    "clue": "Feine Keramikart",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunsthandwerk"
+    ]
+  },
+  {
+    "term": "TONWARE",
+    "clue": "Einfaches Tongefäss",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunsthandwerk"
+    ]
+  },
+  {
+    "term": "GLASBLAESER",
+    "clue": "Formt Glas mit Atem",
+    "difficulty": "schwer",
+    "tags": [
+      "Handwerk"
+    ]
+  },
+  {
+    "term": "SCHMIEDE",
+    "clue": "Werkstatt für Metallarbeiten",
+    "difficulty": "leicht",
+    "tags": [
+      "Handwerk"
+    ]
+  },
+  {
+    "term": "BRONZEGUSS",
+    "clue": "Herstellung von Metallskulpturen",
+    "difficulty": "schwer",
+    "tags": [
+      "Bildhauerei"
+    ]
+  },
+  {
+    "term": "GRAVUR",
+    "clue": "Eingeritzte Verzierung",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunsthandwerk"
+    ]
+  },
+  {
+    "term": "INTARSIE",
+    "clue": "Holzeinlegearbeit",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunsthandwerk"
+    ]
+  },
+  {
+    "term": "TEXTILKUNST",
+    "clue": "Gestaltung mit Stoffen",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "MODEDESIGN",
+    "clue": "Gestaltung von Kleidung",
+    "difficulty": "leicht",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "SCHNEIDEREI",
+    "clue": "Ort zum Nähen von Kleidung",
+    "difficulty": "leicht",
+    "tags": [
+      "Handwerk"
+    ]
+  },
+  {
+    "term": "PAPIERSCHNITT",
+    "clue": "Kunst aus geschnittenem Papier",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunsthandwerk",
+      "Schweiz"
+    ]
+  },
+  {
+    "term": "SCHERENSCHNITT",
+    "clue": "Figur aus gefaltetem Papier geschnitten",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunsthandwerk",
+      "Schweiz"
+    ]
+  },
+  {
+    "term": "HOLZBAU",
+    "clue": "Traditionelle Bauweise mit Holz",
+    "difficulty": "leicht",
+    "tags": [
+      "Architektur",
+      "Schweiz"
+    ]
+  },
+  {
+    "term": "ARCHITEKTUR",
+    "clue": "Baukunst",
+    "difficulty": "leicht",
+    "tags": [
+      "Baukunst"
+    ]
+  },
+  {
+    "term": "FASSADE",
+    "clue": "Aussenseite eines Gebäudes",
+    "difficulty": "leicht",
+    "tags": [
+      "Architektur"
+    ]
+  },
+  {
+    "term": "GRUNDRISS",
+    "clue": "Bauplan von oben gesehen",
+    "difficulty": "mittel",
+    "tags": [
+      "Architektur"
+    ]
+  },
+  {
+    "term": "PFEILER",
+    "clue": "Tragendes Bauelement",
+    "difficulty": "leicht",
+    "tags": [
+      "Architektur"
+    ]
+  },
+  {
+    "term": "GEWÖLBE",
+    "clue": "Bogenförmige Decke",
+    "difficulty": "mittel",
+    "tags": [
+      "Architektur"
+    ]
+  },
+  {
+    "term": "PORTAL",
+    "clue": "Monumentaler Eingang",
+    "difficulty": "mittel",
+    "tags": [
+      "Architektur"
+    ]
+  },
+  {
+    "term": "DOM",
+    "clue": "Hauptkirche",
+    "difficulty": "leicht",
+    "tags": [
+      "Architektur"
+    ]
+  },
+  {
+    "term": "KATHEDRALE",
+    "clue": "Bischofskirche",
+    "difficulty": "mittel",
+    "tags": [
+      "Architektur"
+    ]
+  },
+  {
+    "term": "BASILIKA",
+    "clue": "Kirchenbau mit Mittelschiff",
+    "difficulty": "schwer",
+    "tags": [
+      "Architekturgeschichte"
+    ]
+  },
+  {
+    "term": "KAPELLE",
+    "clue": "Kleines Gotteshaus",
+    "difficulty": "leicht",
+    "tags": [
+      "Religion",
+      "Architektur"
+    ]
+  },
+  {
+    "term": "ALTAR",
+    "clue": "Tisch für Opfer oder Messe",
+    "difficulty": "leicht",
+    "tags": [
+      "Religion"
+    ]
+  },
+  {
+    "term": "FRESKENZYKLUS",
+    "clue": "Reihe von Wandmalereien",
+    "difficulty": "schwer",
+    "tags": [
+      "Malerei"
+    ]
+  },
+  {
+    "term": "MOSAIC",
+    "clue": "Bild aus kleinen Steinen",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunsthandwerk"
+    ]
+  },
+  {
+    "term": "GLASMALEREI",
+    "clue": "Farbige Fensterkunst",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunsthandwerk"
+    ]
+  },
+  {
+    "term": "VITRAGE",
+    "clue": "Zierfenstervorhang",
+    "difficulty": "mittel",
+    "tags": [
+      "Wohnkultur",
+      "Schweiz"
+    ]
+  },
+  {
+    "term": "SCHMUCK",
+    "clue": "Zierde am Körper",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunsthandwerk"
+    ]
+  },
+  {
+    "term": "JUWEL",
+    "clue": "Wertvoller Edelstein",
+    "difficulty": "leicht",
+    "tags": [
+      "Schmuck"
+    ]
+  },
+  {
+    "term": "GOLDSCHMIED",
+    "clue": "Hersteller edler Schmuckstücke",
+    "difficulty": "mittel",
+    "tags": [
+      "Handwerk"
+    ]
+  },
+  {
+    "term": "SILBERSCHMIED",
+    "clue": "Metallkünstler mit Silber",
+    "difficulty": "schwer",
+    "tags": [
+      "Handwerk"
+    ]
+  },
+  {
+    "term": "EMAILLE",
+    "clue": "Glasartige Beschichtung",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunsthandwerk"
+    ]
+  },
+  {
+    "term": "STUCK",
+    "clue": "Putzverzierung an Decken",
+    "difficulty": "mittel",
+    "tags": [
+      "Architektur"
+    ]
+  },
+  {
+    "term": "FRIES",
+    "clue": "Dekorband an Gebäuden",
+    "difficulty": "mittel",
+    "tags": [
+      "Architektur"
+    ]
+  },
+  {
+    "term": "KAPITELL",
+    "clue": "Säulenkopf",
+    "difficulty": "schwer",
+    "tags": [
+      "Architektur"
+    ]
+  },
+  {
+    "term": "SÄULE",
+    "clue": "Vertikale Stütze",
+    "difficulty": "leicht",
+    "tags": [
+      "Architektur"
+    ]
+  },
+  {
+    "term": "ORNAMENTIK",
+    "clue": "Lehre der Verzierungen",
+    "difficulty": "mittel",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "BAUHAUS",
+    "clue": "Deutsche Kunstschule um 1920",
+    "difficulty": "mittel",
+    "tags": [
+      "Design",
+      "Architektur"
+    ]
+  },
+  {
+    "term": "FUNKTIONALISMUS",
+    "clue": "Form folgt Funktion",
+    "difficulty": "schwer",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "ARTDECO",
+    "clue": "Stil der 1920er Jahre",
+    "difficulty": "mittel",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "JUGENDSTIL",
+    "clue": "Verspielte Kunst um 1900",
+    "difficulty": "mittel",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "INDUSTRIEDESIGN",
+    "clue": "Gestaltung von Alltagsgegenständen",
+    "difficulty": "mittel",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "POSTER",
+    "clue": "Plakat zur Gestaltung",
+    "difficulty": "leicht",
+    "tags": [
+      "Grafikdesign"
+    ]
+  },
+  {
+    "term": "LOGO",
+    "clue": "Grafisches Markenzeichen",
+    "difficulty": "leicht",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "LAYOUT",
+    "clue": "Gestaltungsanordnung",
+    "difficulty": "leicht",
+    "tags": [
+      "Grafikdesign"
+    ]
+  },
+  {
+    "term": "RASTER",
+    "clue": "Ordnungssystem für Gestaltung",
+    "difficulty": "mittel",
+    "tags": [
+      "Grafikdesign"
+    ]
+  },
+  {
+    "term": "PIKTOGRAMM",
+    "clue": "Einfaches Symbolbild",
+    "difficulty": "mittel",
+    "tags": [
+      "Grafikdesign"
+    ]
+  },
+  {
+    "term": "SYMMETRIE",
+    "clue": "Spiegelhafte Anordnung",
+    "difficulty": "leicht",
+    "tags": [
+      "Gestaltung"
+    ]
+  },
+  {
+    "term": "BALANCE",
+    "clue": "Gleichgewicht in der Komposition",
+    "difficulty": "leicht",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "VISUALISIERUNG",
+    "clue": "Darstellung von Information",
+    "difficulty": "mittel",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "INFOGRAFIK",
+    "clue": "Grafische Datenaufbereitung",
+    "difficulty": "mittel",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "PLAKATKUNST",
+    "clue": "Gestaltung von Werbepostern",
+    "difficulty": "mittel",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "TYPOLOGIE",
+    "clue": "Klassifikationslehre",
+    "difficulty": "schwer",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "KOMMUNIKATIONSDESIGN",
+    "clue": "Gestaltung von Informationsmedien",
+    "difficulty": "schwer",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "EDITORIAL",
+    "clue": "Gestaltung von Printmedien",
+    "difficulty": "mittel",
+    "tags": [
+      "Grafikdesign"
+    ]
+  },
+  {
+    "term": "BUCHDRUCK",
+    "clue": "Vervielfältigung mit Lettern",
+    "difficulty": "leicht",
+    "tags": [
+      "Druck"
+    ]
+  },
+  {
+    "term": "BLEISATZ",
+    "clue": "Druckverfahren mit Metalllettern",
+    "difficulty": "schwer",
+    "tags": [
+      "Druck"
+    ]
+  },
+  {
+    "term": "LITOGRAF",
+    "clue": "Steindruckkünstler",
+    "difficulty": "mittel",
+    "tags": [
+      "Druck"
+    ]
+  },
+  {
+    "term": "XILOGRAFIE",
+    "clue": "Holzstichkunst",
+    "difficulty": "schwer",
+    "tags": [
+      "Drucktechnik"
+    ]
+  },
+  {
+    "term": "ILLUSTRATION",
+    "clue": "Bildliche Ergänzung zu Text",
+    "difficulty": "leicht",
+    "tags": [
+      "Grafikdesign"
+    ]
+  },
+  {
+    "term": "KINDERBUCH",
+    "clue": "Buch für junge Lesende",
+    "difficulty": "leicht",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "MÄRCHEN",
+    "clue": "Fiktive Erzählung mit Moral",
+    "difficulty": "leicht",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "FABEL",
+    "clue": "Tiergeschichte mit Lehre",
+    "difficulty": "leicht",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "POESIEALBUM",
+    "clue": "Freundesbuch mit Versen",
+    "difficulty": "mittel",
+    "tags": [
+      "Kultur",
+      "Schweiz"
+    ]
+  },
+  {
+    "term": "ZEITSCHRIFT",
+    "clue": "Regelmässig erscheinende Publikation",
+    "difficulty": "leicht",
+    "tags": [
+      "Medien"
+    ]
+  },
+  {
+    "term": "MAGAZIN",
+    "clue": "Illustrierte Zeitschrift",
+    "difficulty": "leicht",
+    "tags": [
+      "Medien"
+    ]
+  },
+  {
+    "term": "FEUILLETON",
+    "clue": "Kultureller Zeitungsteil",
+    "difficulty": "mittel",
+    "tags": [
+      "Medien",
+      "Journalismus"
+    ]
+  },
+  {
+    "term": "KULTURJOURNALISMUS",
+    "clue": "Berichterstattung über Kunst",
+    "difficulty": "schwer",
+    "tags": [
+      "Medien"
+    ]
+  },
+  {
+    "term": "REDAKTION",
+    "clue": "Bearbeitung journalistischer Inhalte",
+    "difficulty": "leicht",
+    "tags": [
+      "Medien"
+    ]
+  },
+  {
+    "term": "LAYOUTER",
+    "clue": "Gestaltet Seiten im Magazin",
+    "difficulty": "mittel",
+    "tags": [
+      "Medien"
+    ]
+  },
+  {
+    "term": "KOMMENTAR",
+    "clue": "Meinungsbeitrag",
+    "difficulty": "leicht",
+    "tags": [
+      "Journalismus"
+    ]
+  },
+  {
+    "term": "LEITARTIKEL",
+    "clue": "Hauptbeitrag in Zeitung",
+    "difficulty": "mittel",
+    "tags": [
+      "Journalismus"
+    ]
+  },
+  {
+    "term": "SATZFEHLER",
+    "clue": "Druck- oder Tippfehler",
+    "difficulty": "leicht",
+    "tags": [
+      "Druck"
+    ]
+  },
+  {
+    "term": "KORREKTUR",
+    "clue": "Überprüfung von Fehlern",
+    "difficulty": "leicht",
+    "tags": [
+      "Sprache"
+    ]
+  },
+  {
+    "term": "STILMITTEL",
+    "clue": "Werkzeug sprachlicher Gestaltung",
+    "difficulty": "mittel",
+    "tags": [
+      "Sprache"
+    ]
+  },
+  {
+    "term": "RHETORIK",
+    "clue": "Kunst der Rede",
+    "difficulty": "leicht",
+    "tags": [
+      "Sprache"
+    ]
+  },
+  {
+    "term": "DEBATTE",
+    "clue": "Austausch von Argumenten",
+    "difficulty": "leicht",
+    "tags": [
+      "Sprache",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "DISKURS",
+    "clue": "Sachliche Auseinandersetzung",
+    "difficulty": "mittel",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "ARGUMENTATION",
+    "clue": "Begründete Darlegung",
+    "difficulty": "mittel",
+    "tags": [
+      "Sprache"
+    ]
+  },
+  {
+    "term": "POETIK",
+    "clue": "Lehre der Dichtkunst",
+    "difficulty": "schwer",
+    "tags": [
+      "Literaturwissenschaft"
+    ]
+  },
+  {
+    "term": "SEMANTIK",
+    "clue": "Lehre der Wortbedeutung",
+    "difficulty": "mittel",
+    "tags": [
+      "Linguistik"
+    ]
+  },
+  {
+    "term": "PHONETIK",
+    "clue": "Lehre der Lautbildung",
+    "difficulty": "mittel",
+    "tags": [
+      "Linguistik"
+    ]
+  },
+  {
+    "term": "MORPHOLOGIE",
+    "clue": "Lehre vom Wortaufbau",
+    "difficulty": "schwer",
+    "tags": [
+      "Linguistik"
+    ]
+  },
+  {
+    "term": "SYNTAX",
+    "clue": "Satzbaulehre",
+    "difficulty": "mittel",
+    "tags": [
+      "Linguistik"
+    ]
+  },
+  {
+    "term": "PRAGMATIK",
+    "clue": "Lehre vom Sprachgebrauch",
+    "difficulty": "schwer",
+    "tags": [
+      "Linguistik"
+    ]
+  },
+  {
+    "term": "METASPRACHE",
+    "clue": "Sprache über Sprache",
+    "difficulty": "schwer",
+    "tags": [
+      "Linguistik"
+    ]
+  },
+  {
+    "term": "KALLIGRAMM",
+    "clue": "Gedicht in Schriftform gestaltet",
+    "difficulty": "schwer",
+    "tags": [
+      "Literatur",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "AKRONYM",
+    "clue": "Wort aus Anfangsbuchstaben",
+    "difficulty": "mittel",
+    "tags": [
+      "Sprache"
+    ]
+  },
+  {
+    "term": "ETYMologie",
+    "clue": "Wortherkunftslehre",
+    "difficulty": "mittel",
+    "tags": [
+      "Linguistik"
+    ]
+  },
+  {
+    "term": "DIALEKT",
+    "clue": "Regionale Sprachform",
+    "difficulty": "leicht",
+    "tags": [
+      "Sprache",
+      "Schweiz"
+    ]
+  },
+  {
+    "term": "MUNDART",
+    "clue": "Regionale Sprechweise",
+    "difficulty": "leicht",
+    "tags": [
+      "Sprache",
+      "Schweiz"
+    ]
+  },
+  {
+    "term": "OBERSAXER",
+    "clue": "Aus Obersaxen stammend",
+    "difficulty": "mittel",
+    "tags": [
+      "Schweiz",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "SPRICHWORT",
+    "clue": "Überlieferte Redensart",
+    "difficulty": "leicht",
+    "tags": [
+      "Sprache",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "REDEWENDUNG",
+    "clue": "Feste sprachliche Wendung",
+    "difficulty": "mittel",
+    "tags": [
+      "Sprache"
+    ]
+  },
+  {
+    "term": "SPRACHKUNST",
+    "clue": "Kreativer Umgang mit Sprache",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur",
+      "Rhetorik"
+    ]
+  },
+  {
+    "term": "RÄTOROMANISCH",
+    "clue": "Eine der Landessprachen der Schweiz",
+    "difficulty": "mittel",
+    "tags": [
+      "Sprache",
+      "Schweiz"
+    ]
+  },
+  {
+    "term": "MULTILINGUAL",
+    "clue": "Mehrsprachig",
+    "difficulty": "leicht",
+    "tags": [
+      "Sprache"
+    ]
+  },
+  {
+    "term": "UEBERSETZUNG",
+    "clue": "Übertragung in andere Sprache",
+    "difficulty": "leicht",
+    "tags": [
+      "Sprache"
+    ]
+  },
+  {
+    "term": "INTERPRETATION",
+    "clue": "Deutung eines Textes oder Kunstwerks",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst",
+      "Literatur"
+    ]
+  },
+  {
+    "term": "HERMENEUTIK",
+    "clue": "Lehre vom Verstehen",
+    "difficulty": "schwer",
+    "tags": [
+      "Philosophie",
+      "Literatur"
+    ]
+  },
+  {
+    "term": "RHYME",
+    "clue": "Klanggleichheit am Wortende",
+    "difficulty": "leicht",
+    "tags": [
+      "Lyrik"
+    ]
+  },
+  {
+    "term": "VERSMASS",
+    "clue": "Rhythmisches Schema eines Gedichts",
+    "difficulty": "mittel",
+    "tags": [
+      "Lyrik"
+    ]
+  },
+  {
+    "term": "STROPHE",
+    "clue": "Abschnitt eines Gedichts",
+    "difficulty": "leicht",
+    "tags": [
+      "Lyrik"
+    ]
+  },
+  {
+    "term": "ZEILENUMBRUCH",
+    "clue": "Ende einer Verszeile",
+    "difficulty": "mittel",
+    "tags": [
+      "Lyrik"
+    ]
+  },
+  {
+    "term": "REIMSILBE",
+    "clue": "Letzte Silbe eines Reims",
+    "difficulty": "schwer",
+    "tags": [
+      "Lyrik"
+    ]
+  },
+  {
+    "term": "MOTTO",
+    "clue": "Leitspruch oder Wahlspruch",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "EMBLEM",
+    "clue": "Symbolische Darstellung",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst",
+      "Heraldik"
+    ]
+  },
+  {
+    "term": "WAPPEN",
+    "clue": "Zeichen einer Familie oder Gemeinde",
+    "difficulty": "leicht",
+    "tags": [
+      "Heraldik"
+    ]
+  },
+  {
+    "term": "HERALDIK",
+    "clue": "Lehre von Wappen",
+    "difficulty": "schwer",
+    "tags": [
+      "Kulturgeschichte"
+    ]
+  },
+  {
+    "term": "MONOGRAMM",
+    "clue": "Künstlerzeichen aus Initialen",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "SIGNATUR",
+    "clue": "Eigenhändige Namenszeichnung",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "MEMOIREN",
+    "clue": "Erinnerungsschriften",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "TAGEBUCH",
+    "clue": "Persönliche Aufzeichnungen",
+    "difficulty": "leicht",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "EPISTEL",
+    "clue": "Briefartige Schrift",
+    "difficulty": "schwer",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "KORRESPONDENZ",
+    "clue": "Briefwechsel",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "ARCHÄOLOGIE",
+    "clue": "Wissenschaft von alten Kulturen",
+    "difficulty": "mittel",
+    "tags": [
+      "Geschichte"
+    ]
+  },
+  {
+    "term": "MUSEUMSPÄDAGOGIK",
+    "clue": "Vermittlung von Kunst und Kultur",
+    "difficulty": "schwer",
+    "tags": [
+      "Museum"
+    ]
+  },
+  {
+    "term": "DENKMALSCHUTZ",
+    "clue": "Erhalt historischer Bauten",
+    "difficulty": "mittel",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "RESTaurATOR",
+    "clue": "Erneuert alte Kunstwerke",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunsthandwerk"
+    ]
+  },
+  {
+    "term": "KULTURERBE",
+    "clue": "Gesamtheit überlieferter Werte",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "WELTKULTURERBE",
+    "clue": "Von UNESCO geschützte Stätte",
+    "difficulty": "mittel",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "BAUDENKMAL",
+    "clue": "Schützenswerte Architektur",
+    "difficulty": "leicht",
+    "tags": [
+      "Architektur"
+    ]
+  },
+  {
+    "term": "KUPPEL",
+    "clue": "Rundes Dach",
+    "difficulty": "leicht",
+    "tags": [
+      "Architektur"
+    ]
+  },
+  {
+    "term": "KREUZGEWÖLBE",
+    "clue": "Architektonische Deckenform",
+    "difficulty": "schwer",
+    "tags": [
+      "Architektur"
+    ]
+  },
+  {
+    "term": "GOTIK",
+    "clue": "Stilepoche mit Spitzbögen",
+    "difficulty": "mittel",
+    "tags": [
+      "Epoche"
+    ]
+  },
+  {
+    "term": "ROMANIK",
+    "clue": "Architekturstil mit Rundbogen",
+    "difficulty": "mittel",
+    "tags": [
+      "Epoche"
+    ]
+  },
+  {
+    "term": "NEOKLASSIZISMUS",
+    "clue": "Rückgriff auf antike Formen",
+    "difficulty": "schwer",
+    "tags": [
+      "Architektur"
+    ]
+  },
+  {
+    "term": "MODERNISMUS",
+    "clue": "Bewegung der 1920er",
+    "difficulty": "mittel",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "GRAFIKDESIGN",
+    "clue": "Gestaltung visueller Kommunikation",
+    "difficulty": "leicht",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "LOGOTYP",
+    "clue": "Grafisches Markenzeichen",
+    "difficulty": "mittel",
+    "tags": [
+      "Design"
+    ]
+  },
+  {
+    "term": "PLAKAT",
+    "clue": "Grafisches Werbemittel",
+    "difficulty": "leicht",
+    "tags": [
+      "Design",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "IKONISCH",
+    "clue": "Symbolhaft berühmt",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "KULTSTATUS",
+    "clue": "Besonderer Verehrungsgrad",
+    "difficulty": "mittel",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "SUBKULTUR",
+    "clue": "Abweichende soziale Szene",
+    "difficulty": "leicht",
+    "tags": [
+      "Soziologie",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "GEGENKULTUR",
+    "clue": "Protestbewegung gegen Normen",
+    "difficulty": "mittel",
+    "tags": [
+      "Soziologie",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "POPULÄRKULTUR",
+    "clue": "Breit akzeptierte Massenkultur",
+    "difficulty": "mittel",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "KRITIKER",
+    "clue": "Bewertet Kunstwerke",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "KULTURFÖRDERUNG",
+    "clue": "Unterstützung von Kunstprojekten",
+    "difficulty": "mittel",
+    "tags": [
+      "Kulturpolitik"
+    ]
+  },
+  {
+    "term": "KULTURPOLITIK",
+    "clue": "Staatliches Handeln im Kunstbereich",
+    "difficulty": "mittel",
+    "tags": [
+      "Politik",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "THEATERFEST",
+    "clue": "Festival für Bühnenkunst",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur",
+      "Bühne"
+    ]
+  },
+  {
+    "term": "FILMFESTIVAL",
+    "clue": "Wettbewerb für Kinofilme",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur",
+      "Film"
+    ]
+  },
+  {
+    "term": "KUNSTMESSE",
+    "clue": "Veranstaltung für Kunstverkauf",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "GALANACHT",
+    "clue": "Festliche Kulturveranstaltung",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "PREISVERLEIHUNG",
+    "clue": "Ehrung für besondere Leistung",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "KULTURPREIS",
+    "clue": "Auszeichnung für kulturelle Leistung",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "AUSZEICHNUNG",
+    "clue": "Offizielle Ehrung",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "JURY",
+    "clue": "Bewertungsgremium",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "NOMINIERUNG",
+    "clue": "Vorschlag für Auszeichnung",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "TROPHÄE",
+    "clue": "Preisobjekt",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "KULTURHAUS",
+    "clue": "Ort kultureller Begegnung",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "STADTTHEATER",
+    "clue": "Kommunale Bühne",
+    "difficulty": "mittel",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "KONZERTSAAL",
+    "clue": "Ort für Musikaufführungen",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "OPERNHAUS",
+    "clue": "Gebäude für Opernaufführungen",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Theater"
+    ]
+  },
+  {
+    "term": "PHILHARMONIE",
+    "clue": "Sinfonieorchester oder Saal",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "KANTOR",
+    "clue": "Leiter eines Kirchenchors",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Religion"
+    ]
+  },
+  {
+    "term": "IKONOSTASE",
+    "clue": "Bilderwand in orthodoxen Kirchen",
+    "difficulty": "schwer",
+    "tags": [
+      "Religion",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "BIBEL",
+    "clue": "Heilige Schrift des Christentums",
+    "difficulty": "leicht",
+    "tags": [
+      "Religion"
+    ]
+  },
+  {
+    "term": "KIRCHENFENSTER",
+    "clue": "Glasmalerei mit biblischen Motiven",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst",
+      "Religion"
+    ]
+  },
+  {
+    "term": "MADONNA",
+    "clue": "Darstellung der Maria",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst",
+      "Religion"
+    ]
+  },
+  {
+    "term": "ENGELSDARSTELLUNG",
+    "clue": "Kunstmotiv mit himmlischen Wesen",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunst",
+      "Religion"
+    ]
+  },
+  {
+    "term": "SAKRALEKUNST",
+    "clue": "Religiöse Kunst",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst",
+      "Religion"
+    ]
+  },
+  {
+    "term": "HEILIGENSKULPTUR",
+    "clue": "Darstellung von Schutzpatron*innen",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunst",
+      "Religion"
+    ]
+  },
+  {
+    "term": "GLOCKENGUSS",
+    "clue": "Herstellung von Kirchenglocken",
+    "difficulty": "mittel",
+    "tags": [
+      "Handwerk",
+      "Religion"
+    ]
+  },
+  {
+    "term": "KLOSTER",
+    "clue": "Wohnstätte von Ordensgemeinschaften",
+    "difficulty": "leicht",
+    "tags": [
+      "Religion"
+    ]
+  },
+  {
+    "term": "NONNE",
+    "clue": "Weibliches Ordensmitglied",
+    "difficulty": "leicht",
+    "tags": [
+      "Religion"
+    ]
+  },
+  {
+    "term": "MÖNCH",
+    "clue": "Männliches Ordensmitglied",
+    "difficulty": "leicht",
+    "tags": [
+      "Religion"
+    ]
+  },
+  {
+    "term": "IKONENMALEREI",
+    "clue": "Ostkirchliche Kunsttradition",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunst",
+      "Religion"
+    ]
+  },
+  {
+    "term": "PILGER",
+    "clue": "Religiöser Reisender",
+    "difficulty": "leicht",
+    "tags": [
+      "Religion",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "WALLFAHRT",
+    "clue": "Religiöse Pilgerreise",
+    "difficulty": "mittel",
+    "tags": [
+      "Religion",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "PROZESSION",
+    "clue": "Zeremonielle Glaubensparade",
+    "difficulty": "mittel",
+    "tags": [
+      "Religion"
+    ]
+  },
+  {
+    "term": "RELIQUIE",
+    "clue": "Heilige Überreste",
+    "difficulty": "schwer",
+    "tags": [
+      "Religion"
+    ]
+  },
+  {
+    "term": "ALTARBLATT",
+    "clue": "Gemälde über heiligem Tisch",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst",
+      "Religion"
+    ]
+  },
+  {
+    "term": "IKONOGRAPH",
+    "clue": "Fachperson für Bilddeutung",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunstwissenschaft"
+    ]
+  },
+  {
+    "term": "KUNSTKRITIK",
+    "clue": "Bewertung von Kunstwerken",
+    "difficulty": "mittel",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "KUNSTTHEORIE",
+    "clue": "Lehre über Kunstbegriffe",
+    "difficulty": "schwer",
+    "tags": [
+      "Philosophie",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "SEMIOTIK",
+    "clue": "Zeichenlehre",
+    "difficulty": "mittel",
+    "tags": [
+      "Philosophie",
+      "Kommunikation"
+    ]
+  },
+  {
+    "term": "PERFORMATIV",
+    "clue": "Handelnd wirkend",
+    "difficulty": "schwer",
+    "tags": [
+      "Theater",
+      "Sprache"
+    ]
+  },
+  {
+    "term": "INTERAKTION",
+    "clue": "Wechselseitiges Handeln",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "PARTIZIPATION",
+    "clue": "Mitwirkung",
+    "difficulty": "mittel",
+    "tags": [
+      "Kultur",
+      "Gesellschaft"
+    ]
+  },
+  {
+    "term": "INKLUSION",
+    "clue": "Einbeziehung aller",
+    "difficulty": "mittel",
+    "tags": [
+      "Gesellschaft"
+    ]
+  },
+  {
+    "term": "DIVERSITÄT",
+    "clue": "Vielfalt",
+    "difficulty": "leicht",
+    "tags": [
+      "Gesellschaft"
+    ]
+  },
+  {
+    "term": "IDENTITÄT",
+    "clue": "Selbstverständnis einer Person",
+    "difficulty": "leicht",
+    "tags": [
+      "Soziologie",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "GENDER",
+    "clue": "Soziales Geschlecht",
+    "difficulty": "mittel",
+    "tags": [
+      "Gesellschaft",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "FEMINISMUS",
+    "clue": "Bewegung für Gleichberechtigung",
+    "difficulty": "mittel",
+    "tags": [
+      "Gesellschaft"
+    ]
+  },
+  {
+    "term": "SYMBOLFIGUR",
+    "clue": "Repräsentative Gestalt",
+    "difficulty": "mittel",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "LEITMOTIV",
+    "clue": "Wiederkehrendes Thema",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "DRAMATURG",
+    "clue": "Textberater im Theater",
+    "difficulty": "mittel",
+    "tags": [
+      "Theater"
+    ]
+  },
+  {
+    "term": "BÜHNENTECHNIK",
+    "clue": "Technische Umsetzung im Theater",
+    "difficulty": "mittel",
+    "tags": [
+      "Theatertechnik"
+    ]
+  },
+  {
+    "term": "BELEUCHTUNG",
+    "clue": "Lichtgestaltung",
+    "difficulty": "leicht",
+    "tags": [
+      "Theater",
+      "Film"
+    ]
+  },
+  {
+    "term": "TONMEISTER",
+    "clue": "Fachperson für Aufnahmequalität",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "KLANGINSTALLATION",
+    "clue": "Raumbezogene Klangkunst",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunst",
+      "Musik"
+    ]
+  },
+  {
+    "term": "FIELDRECORDING",
+    "clue": "Aufnahme von Umweltgeräuschen",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Medienkunst"
+    ]
+  },
+  {
+    "term": "MEDIENKUNST",
+    "clue": "Kunst mit digitalen Mitteln",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst",
+      "Technologie"
+    ]
+  },
+  {
+    "term": "DIGITALART",
+    "clue": "Computerbasierte Kunstform",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst",
+      "Technologie"
+    ]
+  },
+  {
+    "term": "VRINSTALLATION",
+    "clue": "Virtuelle Kunsterfahrung",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunst",
+      "Technologie"
+    ]
+  },
+  {
+    "term": "INTERACTIVE",
+    "clue": "Zum Mitmachen anregend",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst",
+      "Technologie"
+    ]
+  },
+  {
+    "term": "PROJEKTION",
+    "clue": "Bildwurf auf Fläche",
+    "difficulty": "leicht",
+    "tags": [
+      "Film",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "LICHTINSTALLATION",
+    "clue": "Kunst mit Lichtquellen",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst",
+      "Design"
+    ]
+  },
+  {
+    "term": "FESTIVAL",
+    "clue": "Mehrtägige Kulturveranstaltung",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "KUNSTPFAD",
+    "clue": "Ausstellung im Freien",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst",
+      "Tourismus"
+    ]
+  },
+  {
+    "term": "OPENAIR",
+    "clue": "Freiluftveranstaltung",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "STREETPARADE",
+    "clue": "Elektronisches Musikfestival",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Schweiz"
+    ]
+  },
+  {
+    "term": "KABINENBAND",
+    "clue": "Kleine Musikgruppe auf Umzügen",
+    "difficulty": "mittel",
+    "tags": [
+      "Schweiz",
+      "Brauchtum"
+    ]
+  },
+  {
+    "term": "LÄNDLER",
+    "clue": "Schweizer Tanzmusik",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Schweiz"
+    ]
+  },
+  {
+    "term": "JUZ",
+    "clue": "Abk. für Jugendzentrum",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur",
+      "Jugend"
+    ]
+  },
+  {
+    "term": "KULTURFABRIK",
+    "clue": "Umgenutztes Industriegebäude",
+    "difficulty": "mittel",
+    "tags": [
+      "Kultur",
+      "Architektur"
+    ]
+  },
+  {
+    "term": "ATELIERHAUS",
+    "clue": "Gemeinschaftsarbeitsstätte",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "KUNSTSCHULE",
+    "clue": "Ausbildungsort für Kreative",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst",
+      "Bildung"
+    ]
+  },
+  {
+    "term": "MEISTERKLASSE",
+    "clue": "Lehrgang für Fortgeschrittene",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst",
+      "Bildung"
+    ]
+  },
+  {
+    "term": "WERKSTATT",
+    "clue": "Ort des praktischen Schaffens",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst",
+      "Handwerk"
+    ]
+  },
+  {
+    "term": "KUNSTAKADEMIE",
+    "clue": "Hochschule für bildende Künste",
+    "difficulty": "mittel",
+    "tags": [
+      "Bildung"
+    ]
+  },
+  {
+    "term": "PORTFOLIOTAG",
+    "clue": "Vorstellung künstlerischer Arbeiten",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst",
+      "Ausbildung"
+    ]
+  },
+  {
+    "term": "ABSOLVENTENAUSSTELLUNG",
+    "clue": "Schau studentischer Abschlussarbeiten",
+    "difficulty": "schwer",
+    "tags": [
+      "Kunst",
+      "Bildung"
+    ]
+  },
+  {
+    "term": "KUNSTSTUDIUM",
+    "clue": "Akademische Kunstausbildung",
+    "difficulty": "leicht",
+    "tags": [
+      "Bildung"
+    ]
+  },
+  {
+    "term": "SEMESTERAUSSTELLUNG",
+    "clue": "Zwischenpräsentation an Kunstschulen",
+    "difficulty": "mittel",
+    "tags": [
+      "Bildung",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "GALERIESZENE",
+    "clue": "Netzwerk von Kunstschaffenden",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "KUNSTMAGAZIN",
+    "clue": "Fachzeitschrift für Kunst",
+    "difficulty": "leicht",
+    "tags": [
+      "Medien",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "KUNSTKRITIKERIN",
+    "clue": "Bewertende Person im Kulturbereich",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst",
+      "Medien"
+    ]
+  },
+  {
+    "term": "PRESSEFOTO",
+    "clue": "Bild für Berichterstattung",
+    "difficulty": "leicht",
+    "tags": [
+      "Medien",
+      "Fotografie"
+    ]
+  },
+  {
+    "term": "FEATURE",
+    "clue": "Aufwendig produzierter Radiobeitrag",
+    "difficulty": "mittel",
+    "tags": [
+      "Medien"
+    ]
+  },
+  {
+    "term": "RADIOSPIEL",
+    "clue": "Vertontes Hörstück",
+    "difficulty": "mittel",
+    "tags": [
+      "Medien",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "HÖRSPIEL",
+    "clue": "Akustische Erzählung",
+    "difficulty": "leicht",
+    "tags": [
+      "Medien",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "STORYBOARD",
+    "clue": "Szenische Bildplanung",
+    "difficulty": "leicht",
+    "tags": [
+      "Film",
+      "Design"
+    ]
+  },
+  {
+    "term": "DREHPLAN",
+    "clue": "Zeitlicher Ablauf beim Filmdreh",
+    "difficulty": "mittel",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "REQUIEM",
+    "clue": "Totenmesse",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Religion"
+    ]
+  },
+  {
+    "term": "KANTORIN",
+    "clue": "Leiterin eines Chors",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Religion"
+    ]
+  },
+  {
+    "term": "ORGELPFEIFE",
+    "clue": "Einzelteil des Instruments",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Religion"
+    ]
+  },
+  {
+    "term": "CHORGESANG",
+    "clue": "Gesungene Mehrstimmigkeit",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik",
+      "Religion"
+    ]
+  },
+  {
+    "term": "PARTITURBLATT",
+    "clue": "Einzelne Seite einer Komposition",
+    "difficulty": "mittel",
+    "tags": [
+      "Musiktheorie"
+    ]
+  },
+  {
+    "term": "ORCHESTER",
+    "clue": "Gruppe von Instrumentalist*innen",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "SOLIST",
+    "clue": "Einzelperformer im Ensemble",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "TRIO",
+    "clue": "Gruppe von drei Spielenden",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "ENSEMBLELEITUNG",
+    "clue": "Koordination einer Musikgruppe",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "VIOLONCELLO",
+    "clue": "Streichinstrument mit warmem Klang",
+    "difficulty": "mittel",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "GEIGE",
+    "clue": "Kleines Streichinstrument",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "CEMBALO",
+    "clue": "Tasteninstrument des Barock",
+    "difficulty": "mittel",
+    "tags": [
+      "Musikgeschichte"
+    ]
+  },
+  {
+    "term": "SYNTHPOP",
+    "clue": "Musikstil mit elektronischen Klängen",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik",
+      "Popkultur"
+    ]
+  },
+  {
+    "term": "ROCK",
+    "clue": "Musikstil mit E-Gitarre",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "PUNK",
+    "clue": "Rebellische Musikrichtung",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "INDIE",
+    "clue": "Unabhängige Musikszene",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "TECHNO",
+    "clue": "Elektronische Tanzmusik",
+    "difficulty": "leicht",
+    "tags": [
+      "Musik"
+    ]
+  },
+  {
+    "term": "LYRIKER",
+    "clue": "Dichtende Person",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "AUTORIN",
+    "clue": "Schreibende Person",
+    "difficulty": "leicht",
+    "tags": [
+      "Literatur"
+    ]
+  },
+  {
+    "term": "COMIC",
+    "clue": "Bildgeschichte in Panels",
+    "difficulty": "leicht",
+    "tags": [
+      "Literatur",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "GRAPHICNOVEL",
+    "clue": "Erzählung in Comicform",
+    "difficulty": "mittel",
+    "tags": [
+      "Literatur",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "MANGAKUNST",
+    "clue": "Japanische Comictradition",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst",
+      "Asien"
+    ]
+  },
+  {
+    "term": "ANIME",
+    "clue": "Japanische Zeichentrickkunst",
+    "difficulty": "leicht",
+    "tags": [
+      "Film",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "KALLIGRAF",
+    "clue": "Künstler*in der Schrift",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "GRAFFITIKÜNSTLER",
+    "clue": "Person, die Wände gestaltet",
+    "difficulty": "mittel",
+    "tags": [
+      "Streetart"
+    ]
+  },
+  {
+    "term": "PERFORMER",
+    "clue": "Künstler*in in Aktion",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "INSTALLATIONSKUNST",
+    "clue": "Raumbezogene Ausdrucksform",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "KURZFILMPREIS",
+    "clue": "Auszeichnung für Kurzfilme",
+    "difficulty": "leicht",
+    "tags": [
+      "Film",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "FILMPLAKAT",
+    "clue": "Werbeposter für Film",
+    "difficulty": "leicht",
+    "tags": [
+      "Film",
+      "Design"
+    ]
+  },
+  {
+    "term": "FILMARCHIV",
+    "clue": "Sammlung von Filmkopien",
+    "difficulty": "mittel",
+    "tags": [
+      "Film"
+    ]
+  },
+  {
+    "term": "KULTURARCHIV",
+    "clue": "Sammlung historischer Zeugnisse",
+    "difficulty": "mittel",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "KULTURDATENBANK",
+    "clue": "Digitale Sammlung kultureller Werke",
+    "difficulty": "schwer",
+    "tags": [
+      "Kultur",
+      "Technologie"
+    ]
+  },
+  {
+    "term": "AUDIOGUIDE",
+    "clue": "Gerät zur Museumsführung",
+    "difficulty": "leicht",
+    "tags": [
+      "Museum",
+      "Technik"
+    ]
+  },
+  {
+    "term": "KUNSTPFLEGE",
+    "clue": "Erhaltung und Präsentation",
+    "difficulty": "mittel",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "KULTURWISSENSCHAFT",
+    "clue": "Disziplin zur Erforschung von Kultur",
+    "difficulty": "schwer",
+    "tags": [
+      "Wissenschaft"
+    ]
+  },
+  {
+    "term": "IKONENKULT",
+    "clue": "Verehrung heiliger Bilder",
+    "difficulty": "schwer",
+    "tags": [
+      "Religion",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "CHRONOGRAFIE",
+    "clue": "Zeitliche Aufzeichnung",
+    "difficulty": "schwer",
+    "tags": [
+      "Geschichte",
+      "Kunst"
+    ]
+  },
+  {
+    "term": "KUNSTHANDWERK",
+    "clue": "Gestaltung mit funktionalem Nutzen",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst",
+      "Design"
+    ]
+  },
+  {
+    "term": "ARCHIVAR",
+    "clue": "Person, die Dokumente verwaltet",
+    "difficulty": "leicht",
+    "tags": [
+      "Kultur"
+    ]
+  },
+  {
+    "term": "KURATORIN",
+    "clue": "Organisiert Ausstellungen",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst",
+      "Museum"
+    ]
+  },
+  {
+    "term": "KULTURGESCHICHTE",
+    "clue": "Entwicklung kultureller Ausdrucksformen",
+    "difficulty": "mittel",
+    "tags": [
+      "Geschichte",
+      "Kultur"
+    ]
+  },
+  {
+    "term": "ZEITGENÖSSISCHKUNST",
+    "clue": "Aktuelle Kunstformen",
+    "difficulty": "mittel",
+    "tags": [
+      "Kunst"
+    ]
+  },
+  {
+    "term": "KUNSTFORUM",
+    "clue": "Plattform für Diskussionen",
+    "difficulty": "leicht",
+    "tags": [
+      "Kunst",
+      "Kultur"
+    ]
+  }
+]
