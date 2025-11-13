@@ -6,7 +6,7 @@ function TopBar() {
     <header className={styles.topBar}>
       <div className={styles.container}>
         <Link to="/" className={styles.logo}>
-          <img src="/favicon.svg" alt="" className={styles.logoIcon} />
+          <img src="./favicon.svg" alt="" className={styles.logoIcon} />
           chrüzwiis
         </Link>
         <nav className={styles.nav}>

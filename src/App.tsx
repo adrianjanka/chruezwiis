@@ -12,7 +12,7 @@ function App() {
   }, []);
 
   return (
-    <Router>
+    <Router basename="/chruezwiis">
       <Layout>
         <Routes>
           <Route path="/" element={<CrosswordPage />} />
