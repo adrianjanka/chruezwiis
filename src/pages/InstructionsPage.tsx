@@ -36,14 +36,6 @@ function InstructionsPage() {
       </section>
 
       <section className={styles.section}>
-        <h2>Lösungswort</h2>
-        <p>
-          Bestimmte Zellen im Rätsel sind markiert und ergeben zusammen das 8-stellige Lösungswort.
-          Dieses wird automatisch unten angezeigt, sobald Sie die entsprechenden Buchstaben eingeben.
-        </p>
-      </section>
-
-      <section className={styles.section}>
         <h2>Kategorien</h2>
         <p>
           Wählen Sie zwischen verschiedenen Kategorien:
